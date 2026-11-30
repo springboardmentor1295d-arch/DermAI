@@ -1,0 +1,20 @@
+{
+  "model": "mobilenetv3_large",
+  "architecture": "mobilenet_v3_large",
+  "dataset": "PAD-UFES-20",
+  "checkpoint_epoch": 7,
+  "test_images": 346,
+  "accuracy": 0.6473988439306358,
+  "macro_precision": 0.5980294737382953,
+  "macro_recall": 0.61777950310559,
+  "macro_sensitivity": 0.61777950310559,
+  "macro_specificity": 0.9217300486526154,
+  "macro_f1": 0.5966744094661228,
+  "macro_auc_roc_ovr": 0.8953759512770004,
+  "balanced_accuracy": 0.61777950310559,
+  "melanoma_test_support": 5,
+  "melanoma_precision": 0.42857142857142855,
+  "melanoma_recall": 0.6,
+  "melanoma_f1": 0.5,
+  "warning": "Only 5 MEL images are in the held-out test split. MEL metrics and the overall multiclass estimates are preliminary and are not evidence of clinical diagnostic performance."
+}

@@ -1,0 +1,20 @@
+{
+  "model": "efficientnet_b0",
+  "architecture": "efficientnet_b0",
+  "dataset": "PAD-UFES-20",
+  "checkpoint_epoch": 11,
+  "test_images": 346,
+  "accuracy": 0.708092485549133,
+  "macro_precision": 0.6446288221360895,
+  "macro_recall": 0.6913100989187946,
+  "macro_sensitivity": 0.6913100989187946,
+  "macro_specificity": 0.9354256926956729,
+  "macro_f1": 0.6457023262161359,
+  "macro_auc_roc_ovr": 0.8903471992089198,
+  "balanced_accuracy": 0.6913100989187946,
+  "melanoma_test_support": 5,
+  "melanoma_precision": 0.4444444444444444,
+  "melanoma_recall": 0.8,
+  "melanoma_f1": 0.5714285714285714,
+  "warning": "Only 5 MEL images are in the held-out test split. MEL metrics and the overall multiclass estimates are preliminary and are not evidence of clinical diagnostic performance."
+}
