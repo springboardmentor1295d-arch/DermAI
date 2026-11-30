@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pillow
+
+pandas
+torch
+torchvision
+matplotlib
+scikit-learn
+pytest
+httpx
+pwdlib[argon2]
+PyJWT
+numpy
+reportlab
+opencv-python-headless
