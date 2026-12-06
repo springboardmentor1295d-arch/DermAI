@@ -1,0 +1,60 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Dataset files - NEVER PUSH RAW DATA
+# Dataset files - NEVER PUSH DATA
+ml/datasets/raw/
+ml/datasets/processed/
+ml/datasets/splits/
+backend/storage/
+backend/storage/*
+!ml/datasets/raw/.gitkeep
+!ml/datasets/processed/.gitkeep
+!backend/storage/.gitkeep
+
+# Model checkpoints and large files
+*.pth
+*.pt
+*.h5
+*.keras
+*.onnx
+ml/checkpoints/
+
+# Generated model outputs
+ml/outputs/
+
+# Keep output directories available
+!ml/outputs/.gitkeep
+
+
+# Logs and temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Frontend
+node_modules/
+dist/
+build/
+.next/
+.env.local
+
+# IDE
+.vscode/
+.idea/
+
+dermai_report_*.pdf
+*.save
