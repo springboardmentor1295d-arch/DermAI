@@ -7,7 +7,7 @@ Research prototype. Not clinically validated; not a diagnostic device.
 |---|---|
 | Version identifier | `mobilenet_v3_large_finetuned_epoch9` |
 | Architecture | MobileNetV3-Large (torchvision), ImageNet-pretrained, final linear layer replaced (6 outputs) |
-| Checkpoint | `ml/checkpoints/mobilenet/best_mobilenet_v3_large_finetuned.pth` (not in Git; override with `DERMAI_MODEL_CHECKPOINT`) |
+| Checkpoint | `ml/checkpoints/mobilenet/best_mobilenet_v3_large_finetuned.pth` (included in the submission branch; override with `DERMAI_MODEL_CHECKPOINT`) |
 | Class-to-index mapping | 0 ACK (actinic keratosis), 1 BCC (basal cell carcinoma), 2 MEL (melanoma), 3 NEV (nevus), 4 SCC (squamous cell carcinoma), 5 SEK (seborrheic keratosis); the checkpoint stores `class_names` and loading fails if they differ |
 | Input | RGB, 224 x 224 |
 | Normalisation | ImageNet mean `[0.485, 0.456, 0.406]`, std `[0.229, 0.224, 0.225]` |
