@@ -1,0 +1,10 @@
+{
+  "method": "temperature_scaling",
+  "temperature": 1.2139204083877637,
+  "validation_records": 370,
+  "validation_nll_before": 1.2130149548454985,
+  "validation_nll_after": 1.200027096756278,
+  "fit_split": "validation_labeled.csv",
+  "test_data_used_for_fit": false,
+  "model_sha256": "beb16a302fb046c3ef389c7bce76a6ab122f49c604eec3a03532a50a0ba52744"
+}

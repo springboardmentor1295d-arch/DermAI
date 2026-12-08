@@ -1,0 +1,16 @@
+{
+  "dataset_root": "D:\\Dermi_AI\\Dataset1",
+  "dataset_present": false,
+  "image_count": 0,
+  "image_extensions": {},
+  "image_level_metadata_files": [],
+  "mask_or_polygon_asset_candidates": [],
+  "bounding_box_asset_candidates": [],
+  "tabular_metadata": [],
+  "structured_annotation_metadata": [],
+  "text_annotation_asset_candidates": [],
+  "spatial_annotation_evidence": "blocked_dataset_missing",
+  "limitations": [
+    "Dataset root does not exist; no local images, labels, masks, or boxes can be verified."
+  ]
+}

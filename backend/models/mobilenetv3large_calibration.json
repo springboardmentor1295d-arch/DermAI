@@ -1,0 +1,7 @@
+{
+  "method": "temperature_scaling",
+  "temperature": 0.9531988727279362,
+  "validation_nll": 1.059353969230704,
+  "fitted_on": "patient-disjoint validation split only",
+  "model_sha256": "6da6ea363ebc4fa9b57ad9894f0858165aecbff7415a25484ccdc43042c812f9"
+}

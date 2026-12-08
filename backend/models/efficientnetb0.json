@@ -1,0 +1,22 @@
+{
+  "architecture": "efficientnetb0",
+  "display_name": "EfficientNet-B0",
+  "class_order": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+  ],
+  "input_scale": "0_255",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "backbone_preprocessing": "included in Keras Applications model",
+  "model_file": "efficientnetb0.keras",
+  "weights_initialization": "imagenet",
+  "calibration_file": "efficientnetb0_calibration.json"
+}

@@ -1,0 +1,111 @@
+{
+  "architecture": "mobilenetv3large",
+  "display_name": "MobileNetV3-Large",
+  "weights_initialization": "imagenet",
+  "class_order": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+  ],
+  "dataset": "PAD-UFES-20",
+  "split": "patient-disjoint held-out test; test data used only after training and validation",
+  "records": {
+    "train": 1582,
+    "validation": 370,
+    "test": 346
+  },
+  "patients": {
+    "train": 961,
+    "validation": 206,
+    "test": 206
+  },
+  "selected_validation_loss": 1.06015145778656,
+  "test_accuracy": 0.5491329479768786,
+  "test_balanced_accuracy": 0.4782464918334483,
+  "test_macro_f1": 0.4632073502752368,
+  "test_weighted_f1": 0.5541275865512635,
+  "test_melanoma_support": 5,
+  "temperature": 0.9531988727279362,
+  "test_calibration_raw": {
+    "nll": 1.1554343048901659,
+    "brier": 0.5945741681148706,
+    "ece_10_bins": 0.014927411785704552
+  },
+  "test_calibration_temperature_scaled": {
+    "nll": 1.1576891852777487,
+    "brier": 0.5954077160050585,
+    "ece_10_bins": 0.024130023195905556
+  },
+  "classification_report": {
+    "ACK": {
+      "precision": 0.6082474226804123,
+      "recall": 0.6413043478260869,
+      "f1-score": 0.6243386243386243,
+      "support": 92.0
+    },
+    "BCC": {
+      "precision": 0.6547619047619048,
+      "recall": 0.4583333333333333,
+      "f1-score": 0.5392156862745098,
+      "support": 120.0
+    },
+    "MEL": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "NEV": {
+      "precision": 0.6730769230769231,
+      "recall": 0.8333333333333334,
+      "f1-score": 0.7446808510638298,
+      "support": 42.0
+    },
+    "SCC": {
+      "precision": 0.24242424242424243,
+      "recall": 0.38095238095238093,
+      "f1-score": 0.2962962962962963,
+      "support": 42.0
+    },
+    "SEK": {
+      "precision": 0.5952380952380952,
+      "recall": 0.5555555555555556,
+      "f1-score": 0.5747126436781609,
+      "support": 45.0
+    },
+    "accuracy": 0.5491329479768786,
+    "macro avg": {
+      "precision": 0.46229143136359635,
+      "recall": 0.4782464918334483,
+      "f1-score": 0.4632073502752368,
+      "support": 346.0
+    },
+    "weighted avg": {
+      "precision": 0.5773611407363866,
+      "recall": 0.5491329479768786,
+      "f1-score": 0.5541275865512635,
+      "support": 346.0
+    }
+  },
+  "model_file": "backend\\models\\mobilenetv3large.keras",
+  "report_directory": "reports\\model_comparison\\mobilenetv3large",
+  "limitations": [
+    "Research prototype only; not a diagnostic or screening service.",
+    "PAD-UFES-20 has a small MEL test support; class-specific estimates are uncertain.",
+    "Patient-level splitting protects against patient overlap but does not replace external validation."
+  ],
+  "training_config": {
+    "head_epochs_requested": 3,
+    "head_epochs_completed": 3,
+    "fine_tune_epochs_requested": 2,
+    "fine_tune_epochs_completed": 2,
+    "batch_size": 16,
+    "patience": 2,
+    "unfreeze_layers": 30,
+    "fine_tune_learning_rate": 1e-05,
+    "seed": 2026
+  }
+}

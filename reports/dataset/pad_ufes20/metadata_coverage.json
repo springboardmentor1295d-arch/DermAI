@@ -1,0 +1,150 @@
+{
+  "metadata_file": "C:\\Users\\saina\\Downloads\\DERMAI\\Dermi_AI\\data\\PAD-UFES-20\\metadata.csv",
+  "record_count": 2298,
+  "columns": [
+    "patient_id",
+    "lesion_id",
+    "smoke",
+    "drink",
+    "background_father",
+    "background_mother",
+    "age",
+    "pesticide",
+    "gender",
+    "skin_cancer_history",
+    "cancer_history",
+    "has_piped_water",
+    "has_sewage_system",
+    "fitspatrick",
+    "region",
+    "diameter_1",
+    "diameter_2",
+    "diagnostic",
+    "itch",
+    "grew",
+    "hurt",
+    "changed",
+    "bleed",
+    "elevation",
+    "img_id",
+    "biopsed"
+  ],
+  "missingness_by_column": {
+    "patient_id": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "lesion_id": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "smoke": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "drink": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "background_father": {
+      "missing_count": 818,
+      "missing_percent": 35.6
+    },
+    "background_mother": {
+      "missing_count": 822,
+      "missing_percent": 35.77
+    },
+    "age": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "pesticide": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "gender": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "skin_cancer_history": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "cancer_history": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "has_piped_water": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "has_sewage_system": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "fitspatrick": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "region": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "diameter_1": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "diameter_2": {
+      "missing_count": 804,
+      "missing_percent": 34.99
+    },
+    "diagnostic": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "itch": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "grew": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "hurt": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "changed": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "bleed": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "elevation": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "img_id": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    },
+    "biopsed": {
+      "missing_count": 0,
+      "missing_percent": 0.0
+    }
+  },
+  "skin_tone_column": "fitspatrick",
+  "skin_tone_value_counts": {
+    "1.0": 153,
+    "2.0": 876,
+    "3.0": 392,
+    "4.0": 62,
+    "5.0": 10,
+    "6.0": 1,
+    "<missing>": 804
+  },
+  "skin_tone_distribution_by_diagnostic_csv": "fitspatrick_by_diagnostic.csv",
+  "interpretation": "The source column is named 'fitspatrick'. Values are reported as supplied and are not independently validated skin-tone measurements. Missingness and group counts describe this dataset only; they do not establish representative coverage, fairness, or model performance across skin tones."
+}

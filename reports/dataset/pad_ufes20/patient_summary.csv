@@ -1,0 +1,6 @@
+Metric,Value
+Total records,2298
+Unique patients,1373
+Unique lesions,1641
+Duplicate image IDs,0
+Duplicate patient-lesion pairs,407

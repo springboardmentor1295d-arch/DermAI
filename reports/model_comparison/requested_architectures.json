@@ -1,0 +1,28 @@
+{
+  "dataset": "PAD-UFES-20",
+  "patient_disjoint": true,
+  "results": [
+    {
+      "architecture": "efficientnetb0",
+      "display_name": "EfficientNet-B0",
+      "weights_initialization": "imagenet",
+      "test_records": 346,
+      "test_melanoma_support": 5,
+      "test_accuracy": 0.48554913294797686,
+      "test_balanced_accuracy": 0.49750977685760295,
+      "test_macro_f1": 0.4449158555368767,
+      "test_weighted_f1": 0.49579431358572096
+    },
+    {
+      "architecture": "mobilenetv3large",
+      "display_name": "MobileNetV3-Large",
+      "weights_initialization": "imagenet",
+      "test_records": 346,
+      "test_melanoma_support": 5,
+      "test_accuracy": 0.5491329479768786,
+      "test_balanced_accuracy": 0.4782464918334483,
+      "test_macro_f1": 0.4632073502752368,
+      "test_weighted_f1": 0.5541275865512635
+    }
+  ]
+}

@@ -1,0 +1,367 @@
+
+
+/* ==========================================
+   DermAI — Professional Research Dashboard
+   Visual styling only; existing features kept
+   ========================================== */
+
+:root {
+  color-scheme: dark;
+  --dermai-primary: #2dd4bf;
+  --dermai-primary-dark: #14b8a6;
+  --dermai-ink: #e5edf8;
+  --dermai-muted: #9aabc2;
+  --dermai-border: rgba(148, 163, 184, 0.17);
+  --dermai-surface: #111c2f;
+  --dermai-background: #08111f;
+  --dermai-radius: 16px;
+  --dermai-shadow: 0 12px 32px rgba(0, 0, 0, 0.18);
+}
+
+[hidden] {
+  display: none !important;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 24px;
+}
+
+body {
+  min-height: 100vh;
+  color: var(--dermai-ink);
+  background:
+    radial-gradient(ellipse at 12% 0%, rgba(45, 212, 191, 0.09), transparent 34%),
+    linear-gradient(145deg, #08111f, #0b1526 58%, #0d192b);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+button,
+input,
+textarea,
+select {
+  font: inherit;
+}
+
+button,
+a {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  transition:
+    background-color 0.2s ease,
+    border-color 0.2s ease,
+    box-shadow 0.2s ease,
+    transform 0.2s ease;
+}
+
+button:focus-visible,
+a:focus-visible,
+input:focus-visible {
+  outline: 3px solid rgba(45, 212, 191, 0.65);
+  outline-offset: 3px;
+}
+
+/* Navigation */
+
+.nav-item {
+  border: 1px solid transparent;
+  border-radius: 10px;
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+.nav-item:hover {
+  color: #99f6e4;
+  background: rgba(45, 212, 191, 0.08);
+}
+
+.nav-item.active {
+  color: #5eead4;
+  background: rgba(45, 212, 191, 0.12);
+  border-color: rgba(45, 212, 191, 0.12);
+}
+
+/* Cards and panels */
+
+.card,
+.panel,
+.stat-card,
+.upload-card,
+.report-card,
+.metric-card {
+  color: var(--dermai-ink);
+  background: linear-gradient(145deg, #132039, #101a2c);
+  border: 1px solid var(--dermai-border);
+  border-radius: var(--dermai-radius);
+  box-shadow: var(--dermai-shadow);
+}
+
+/* Image upload area */
+
+#drop-zone {
+  border: 1px dashed rgba(45, 212, 191, 0.42);
+  border-radius: var(--dermai-radius);
+  background: rgba(7, 16, 30, 0.58);
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+#drop-zone:hover,
+#drop-zone.drag-over {
+  border-color: var(--dermai-primary);
+  background: rgba(45, 212, 191, 0.075);
+}
+
+#upload-button {
+  color: #06221f;
+  background: linear-gradient(135deg, #5eead4, #2dd4bf);
+  border: 1px solid transparent;
+  border-radius: 10px;
+  font-weight: 700;
+  box-shadow: 0 5px 18px rgba(20, 184, 166, 0.14);
+}
+
+#upload-button:hover:not(:disabled) {
+  background: linear-gradient(135deg, #99f6e4, #5eead4);
+  box-shadow: 0 8px 24px rgba(20, 184, 166, 0.22);
+  transform: translateY(-1px);
+}
+
+#upload-button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+  box-shadow: none;
+}
+
+#remove-button {
+  color: #d0dbea;
+  background: #17253b;
+  border: 1px solid var(--dermai-border);
+  border-radius: 10px;
+}
+
+#remove-button:hover:not(:disabled) {
+  color: #fecaca;
+  background: rgba(185, 28, 28, 0.14);
+  border-color: rgba(248, 113, 113, 0.35);
+}
+
+/* Selected image preview */
+
+#image-preview {
+  display: block;
+  max-width: 100%;
+  max-height: 420px;
+  margin: 0 auto;
+  object-fit: contain;
+  border-radius: 12px;
+  background: #080f1e;
+}
+
+#preview-caption {
+  overflow-wrap: anywhere;
+  color: var(--dermai-muted);
+  font-size: 0.875rem;
+}
+
+/* API status */
+
+#api-status {
+  font-weight: 700;
+}
+
+#api-dot.online {
+  background: #34d399;
+  box-shadow: 0 0 0 4px rgba(52, 211, 153, 0.12);
+}
+
+/* Prediction report */
+
+#report-details {
+  overflow-wrap: anywhere;
+  color: var(--dermai-ink);
+  line-height: 1.7;
+}
+
+#report-details h3 {
+  margin: 0 0 18px;
+  font-size: 1.12rem;
+  font-weight: 750;
+  letter-spacing: -0.02em;
+}
+
+#report-details h2 {
+  margin: 8px 0 12px;
+  color: #5eead4;
+  font-size: clamp(1.25rem, 3vw, 1.8rem);
+  line-height: 1.35;
+}
+
+#report-details h4 {
+  margin: 24px 0 12px;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+#report-details p {
+  color: #c1cde0;
+  line-height: 1.7;
+}
+
+/* Class score bars */
+
+.prediction-score-row {
+  margin: 16px 0;
+}
+
+.prediction-score-label {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 8px;
+  color: #d4deec;
+  font-size: 0.9rem;
+}
+
+.prediction-score-track {
+  width: 100%;
+  height: 9px;
+  overflow: hidden;
+  border-radius: 999px;
+  background: #26364d;
+}
+
+.prediction-score-bar {
+  height: 100%;
+  border-radius: 999px;
+  background: linear-gradient(90deg, #2dd4bf, #38bdf8);
+  transition: width 0.4s ease;
+}
+
+/* Research disclaimer */
+
+.medical-notice {
+  margin-top: 24px;
+  padding: 14px 16px;
+  border: 1px solid rgba(251, 191, 36, 0.3);
+  border-radius: 12px;
+  background: rgba(245, 158, 11, 0.08);
+  color: #fde68a !important;
+  font-size: 0.875rem;
+  line-height: 1.7;
+}
+
+/* Upload feedback */
+
+.feedback {
+  margin-top: 12px;
+  font-size: 0.9rem;
+  line-height: 1.55;
+}
+
+.feedback.success {
+  color: #6ee7b7;
+}
+
+.feedback.error {
+  color: #fca5a5;
+}
+
+/* Other text and form controls */
+
+::selection {
+  color: #06221f;
+  background: #5eead4;
+}
+
+input,
+textarea,
+select {
+  color: var(--dermai-ink);
+  background-color: #111c2f;
+  border-color: var(--dermai-border);
+}
+
+a {
+  transition: color 0.2s ease;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+  :root {
+    --dermai-radius: 12px;
+  }
+
+  #image-preview {
+    max-height: 300px;
+  }
+
+  #report-details h2 {
+    font-size: 1.3rem;
+  }
+
+  .card,
+  .panel,
+  .stat-card,
+  .upload-card,
+  .report-card,
+  .metric-card {
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.14);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* DermAI dashboard layout fix */
+.app-shell {
+  display: grid;
+  grid-template-columns: 250px minmax(0, 1fr);
+  width: 100%;
+  max-width: 1600px;
+  min-height: 100vh;
+  margin: 0 auto;
+}
+
+.sidebar {
+  width: 250px;
+  min-width: 0;
+}
+
+.main-content {
+  width: 100%;
+  min-width: 0;
+  padding: 32px;
+}
+
+@media (max-width: 760px) {
+  .app-shell {
+    grid-template-columns: 1fr;
+  }
+
+  .sidebar {
+    width: 100%;
+  }
+
+  .main-content {
+    padding: 20px 16px;
+  }
+}

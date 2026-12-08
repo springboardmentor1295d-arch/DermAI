@@ -1,0 +1,12 @@
+{
+  "purpose": "ISIC segmentation sample, not diagnostic dataset",
+  "image_count": 20,
+  "mask_count": 20,
+  "splits": {
+    "test": 3,
+    "train": 14,
+    "validation": 3
+  },
+  "diagnostic_labels": "not present",
+  "patient_ids": "not present"
+}

@@ -1,0 +1,3 @@
+architecture,display_name,weights_initialization,test_records,test_melanoma_support,test_accuracy,test_balanced_accuracy,test_macro_f1,test_weighted_f1
+efficientnetb0,EfficientNet-B0,imagenet,346,5,0.48554913294797686,0.49750977685760295,0.4449158555368767,0.49579431358572096
+mobilenetv3large,MobileNetV3-Large,imagenet,346,5,0.5491329479768786,0.4782464918334483,0.4632073502752368,0.5541275865512635

@@ -1,47 +1,29 @@
-# Python
 __pycache__/
 *.py[cod]
-*$py.class
-*.so
-.Python
-env/
-build/
-develop-eggs/
-dist/
-downloads/
-eggs/
-.eggs/
-lib/
-lib64/
-parts/
-sdist/
-var/
-wheels/
-*.egg-info/
-.installed.cfg
-*.egg
-.pytest_cache/
-
-# Node
-node_modules/
+.venv/
+backend/storage/
+backend/storage/.auth-secret
+backend/storage/masks/
+data/localization/
+*.sqlite3
 frontend/node_modules/
 frontend/dist/
-npm-debug.log*
-yarn-debug.log*
-yarn-error.log*
+**/.env
+**/.env.*
+!**/.env.example
+tmp/
+output/
+*.zip
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.github-staging/
+.github-staging-retry/
 
-# Environments & Secrets
-.env
-.env.local
-.env.*.local
-*.db
-*.sqlite
-dermai.db
+# Exclude all README files from GitHub submission
+**/README*
 
-# OS
-.DS_Store
-Thumbs.db
+data/PAD-UFES-20/
 
-# Large raw datasets (do NOT commit to git)
-data/
-C:/DermAI_EDA/
+README.md

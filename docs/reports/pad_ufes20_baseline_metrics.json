@@ -1,0 +1,69 @@
+{
+  "model": "C:\\Users\\saina\\Downloads\\DERMAI\\backend\\models\\dermai_mobilenetv2.keras",
+  "test_images_in_csv": 346,
+  "test_images_evaluated": 346,
+  "failed_images": 0,
+  "misclassified_images": 181,
+  "accuracy": 0.476878612716763,
+  "macro_f1": 0.3932521727235104,
+  "weighted_f1": 0.48484889323601754,
+  "class_names": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+  ],
+  "classification_report": {
+    "ACK": {
+      "precision": 0.5636363636363636,
+      "recall": 0.6739130434782609,
+      "f1-score": 0.6138613861386139,
+      "support": 92.0
+    },
+    "BCC": {
+      "precision": 0.5949367088607594,
+      "recall": 0.39166666666666666,
+      "f1-score": 0.4723618090452261,
+      "support": 120.0
+    },
+    "MEL": {
+      "precision": 0.0,
+      "recall": 0.0,
+      "f1-score": 0.0,
+      "support": 5.0
+    },
+    "NEV": {
+      "precision": 0.6896551724137931,
+      "recall": 0.47619047619047616,
+      "f1-score": 0.5633802816901409,
+      "support": 42.0
+    },
+    "SCC": {
+      "precision": 0.2676056338028169,
+      "recall": 0.4523809523809524,
+      "f1-score": 0.336283185840708,
+      "support": 42.0
+    },
+    "SEK": {
+      "precision": 0.3695652173913043,
+      "recall": 0.37777777777777777,
+      "f1-score": 0.37362637362637363,
+      "support": 45.0
+    },
+    "accuracy": 0.476878612716763,
+    "macro avg": {
+      "precision": 0.4142331826841729,
+      "recall": 0.39532148608235557,
+      "f1-score": 0.3932521727235104,
+      "support": 346.0
+    },
+    "weighted avg": {
+      "precision": 0.5204691883281586,
+      "recall": 0.476878612716763,
+      "f1-score": 0.48484889323601754,
+      "support": 346.0
+    }
+  }
+}

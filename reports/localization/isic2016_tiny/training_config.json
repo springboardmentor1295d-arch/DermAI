@@ -1,0 +1,29 @@
+{
+  "experiment": "small ISIC 2016 lesion segmentation U-Net",
+  "seed": 2026,
+  "split_counts": {
+    "train": 14,
+    "validation": 3,
+    "test": 3
+  },
+  "input_size": [
+    224,
+    224
+  ],
+  "input_channels": "RGB",
+  "image_interpolation": "bilinear",
+  "mask_interpolation": "nearest",
+  "input_normalization": "RGB uint8 / 255 to float32 [0,1]",
+  "mask_encoding": "grayscale PNG threshold >=128 to binary [0,1]",
+  "loss": "binary_crossentropy + soft Dice loss",
+  "optimizer": "Adam",
+  "learning_rate": 0.001,
+  "batch_size": 2,
+  "maximum_epochs": 8,
+  "checkpoint_criterion": "maximum validation thresholded Dice at 0.5",
+  "early_stopping": "validation Dice patience 4, restore best weights",
+  "augmentation": "training-only horizontal/vertical flips and 90-degree rotations",
+  "device": [
+    "/physical_device:CPU:0"
+  ]
+}

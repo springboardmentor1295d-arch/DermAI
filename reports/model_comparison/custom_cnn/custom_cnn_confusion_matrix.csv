@@ -1,0 +1,7 @@
+actual/predicted,ACK,BCC,MEL,NEV,SCC,SEK
+ACK,0,92,0,0,0,0
+BCC,0,119,0,1,0,0
+MEL,0,5,0,0,0,0
+NEV,0,41,0,1,0,0
+SCC,0,42,0,0,0,0
+SEK,0,45,0,0,0,0

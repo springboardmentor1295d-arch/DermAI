@@ -1,0 +1,33 @@
+{
+  "evaluated_at_utc": "2026-10-31T15:59:21.024916+00:00",
+  "checkpoint": "backend\\models\\localization\\isic2016_tiny_unet.keras",
+  "checkpoint_selected_by": "maximum validation thresholded Dice at 0.5",
+  "test_count": 3,
+  "mean_dice": 0.5860127498661375,
+  "std_dice": 0.38025606818320273,
+  "mean_iou": 0.5099508553657325,
+  "std_iou": 0.35802449592316726,
+  "per_image": [
+    {
+      "image_id": "ISIC_0000002",
+      "dice": 0.7570795607782701,
+      "iou": 0.6091134531928084
+    },
+    {
+      "image_id": "ISIC_0011207",
+      "dice": 0.05895457076935317,
+      "iou": 0.030372586793458212
+    },
+    {
+      "image_id": "ISIC_0000206",
+      "dice": 0.9420041180507893,
+      "iou": 0.8903665261109309
+    }
+  ],
+  "limitations": [
+    "Only a deterministic small subset of the official training set was sampled.",
+    "Evaluation is on an image-level held-out subset, not the official challenge test split.",
+    "No patient identifiers are present in this download; patient-level splitting could not be applied.",
+    "Results do not establish performance on PAD-UFES smartphone clinical images or in clinical use."
+  ]
+}
