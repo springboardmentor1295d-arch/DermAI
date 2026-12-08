@@ -1,0 +1,1070 @@
+/* ==========================================================================
+   Clinician / Doctor Dashboard - Clean Healthcare SaaS Aesthetic
+   ========================================================================== */
+
+.clinician-page-wrapper {
+  min-height: 100vh;
+  background-color: #FAFAFE;
+  padding: 2rem 1.5rem 5rem;
+  color: #1E1B4B;
+  font-family: inherit;
+}
+
+.clinician-content-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Page Header */
+.clinician-hero-header {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 16px;
+  padding: 1.75rem 2rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04), 0 1px 2px -1px rgba(112, 68, 212, 0.02);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.clinician-hero-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.clinician-category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #7044D4;
+  background: #F5F3FF;
+  border: 1px solid #EDE9FE;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  width: fit-content;
+}
+
+.clinician-category-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #7044D4;
+}
+
+.clinician-hero-title {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #1E1B4B;
+  letter-spacing: -0.02em;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.clinician-doctor-chip {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #047857;
+  background: #ECFDF5;
+  border: 1px solid #A7F3D0;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.clinician-hero-desc {
+  color: #64748B;
+  font-size: 0.925rem;
+  margin: 0;
+  max-width: 680px;
+  line-height: 1.5;
+}
+
+.clinician-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.btn-saas-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.15rem;
+  background: #FFFFFF;
+  color: #475569;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.btn-saas-secondary:hover {
+  background: #F8FAFC;
+  border-color: #CBD5E1;
+  color: #1E293B;
+}
+
+.btn-saas-secondary:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.btn-saas-primary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  background: #7044D4;
+  color: #FFFFFF;
+  font-size: 0.875rem;
+  font-weight: 600;
+  border: 1px solid #7044D4;
+  border-radius: 10px;
+  cursor: pointer;
+  text-decoration: none;
+  transition: all 0.15s ease-in-out;
+  box-shadow: 0 1px 2px rgba(112, 68, 212, 0.15);
+}
+
+.btn-saas-primary:hover {
+  background: #5B32BA;
+  border-color: #5B32BA;
+}
+
+.spin-icon {
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  from { transform: rotate(0deg); }
+  to { transform: rotate(360deg); }
+}
+
+/* ==========================================================================
+   KPI Metrics Row (Healthcare SaaS Cards)
+   ========================================================================== */
+
+.clinician-kpi-row {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.saas-kpi-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 14px;
+  padding: 1.35rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.saas-kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(112, 68, 212, 0.07);
+  border-color: #DDD6FE;
+}
+
+.kpi-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.75rem;
+}
+
+.kpi-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #64748B;
+}
+
+.kpi-icon-bubble {
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.kpi-bubble-purple {
+  background: #F5F3FF;
+  color: #7044D4;
+}
+
+.kpi-bubble-danger {
+  background: #FEF2F2;
+  color: #DC2626;
+}
+
+.kpi-bubble-amber {
+  background: #FFFBEB;
+  color: #D97706;
+}
+
+.kpi-bubble-emerald {
+  background: #ECFDF5;
+  color: #059669;
+}
+
+.kpi-big-number {
+  font-size: 2rem;
+  font-weight: 700;
+  color: #0F172A;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  margin-bottom: 0.35rem;
+}
+
+.kpi-subtext {
+  font-size: 0.8rem;
+  color: #64748B;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.kpi-accent-danger {
+  color: #DC2626;
+  font-weight: 600;
+}
+
+.kpi-progress-bar {
+  width: 100%;
+  height: 5px;
+  background: #F1F5F9;
+  border-radius: 9999px;
+  margin-top: 0.5rem;
+  overflow: hidden;
+}
+
+.kpi-progress-fill {
+  height: 100%;
+  background: #7044D4;
+  border-radius: 9999px;
+  transition: width 0.4s ease;
+}
+
+/* ==========================================================================
+   Filter & Search Toolbar
+   ========================================================================== */
+
+.clinician-controls-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 14px;
+  padding: 1rem 1.25rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.search-input-wrapper {
+  position: relative;
+  flex: 1;
+  min-width: 260px;
+  max-width: 380px;
+}
+
+.search-input-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.search-input-field {
+  width: 100%;
+  padding: 0.6rem 2.2rem 0.6rem 2.65rem;
+  font-size: 0.875rem;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  background: #F8FAFC;
+  color: #0F172A;
+  outline: none;
+  transition: all 0.15s ease-in-out;
+}
+
+.search-input-field:focus {
+  background: #FFFFFF;
+  border-color: #7044D4;
+  box-shadow: 0 0 0 3px rgba(112, 68, 212, 0.08);
+}
+
+.search-clear-btn {
+  position: absolute;
+  right: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #94A3B8;
+  cursor: pointer;
+  padding: 0.2rem;
+  font-size: 0.85rem;
+}
+
+.filter-segments-group {
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  background: #F1F5F9;
+  padding: 0.25rem;
+  border-radius: 10px;
+  flex-wrap: wrap;
+}
+
+.segment-btn {
+  padding: 0.4rem 0.75rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  color: #64748B;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.segment-btn:hover {
+  color: #0F172A;
+}
+
+.segment-btn.active {
+  background: #FFFFFF;
+  color: #7044D4;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.segment-count-badge {
+  font-size: 0.7rem;
+  font-weight: 600;
+  background: #F5F3FF;
+  color: #7044D4;
+  padding: 0.1rem 0.4rem;
+  border-radius: 9999px;
+}
+
+.segment-btn.active .segment-count-badge {
+  background: #EDE9FE;
+}
+
+.status-dropdown-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+
+.saas-select-field {
+  padding: 0.5rem 0.85rem;
+  font-size: 0.825rem;
+  font-weight: 500;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  background: #F8FAFC;
+  color: #334155;
+  outline: none;
+  cursor: pointer;
+}
+
+.saas-select-field:focus {
+  border-color: #7044D4;
+  background: #FFFFFF;
+}
+
+/* ==========================================================================
+   Table Container & Table Elements
+   ========================================================================== */
+
+.clinician-table-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.clinician-card-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #F1F5F9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.clinician-card-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.clinician-card-meta {
+  font-size: 0.825rem;
+  color: #64748B;
+}
+
+.saas-table-responsive {
+  width: 100%;
+  overflow-x: auto;
+}
+
+.saas-medical-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.saas-medical-table th {
+  padding: 0.85rem 1.25rem;
+  background: #F8FAFC;
+  color: #64748B;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #E2E8F0;
+  white-space: nowrap;
+}
+
+.saas-medical-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #F1F5F9;
+  vertical-align: middle;
+}
+
+.saas-medical-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.saas-medical-table tbody tr:hover {
+  background-color: #FBFBFF;
+}
+
+.saas-medical-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* Table Item Components */
+.case-id-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #7044D4;
+  text-decoration: none;
+  background: #F5F3FF;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+  border: 1px solid #EDE9FE;
+  transition: all 0.15s;
+}
+
+.case-id-code:hover {
+  background: #EDE9FE;
+  color: #5B32BA;
+}
+
+.patient-cell-wrap {
+  display: flex;
+  flex-direction: column;
+}
+
+.patient-email-text {
+  font-weight: 500;
+  color: #0F172A;
+  max-width: 220px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.patient-id-sub {
+  font-size: 0.75rem;
+  color: #94A3B8;
+  font-family: monospace;
+}
+
+.diagnosis-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.diagnosis-name {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.diagnosis-category {
+  font-size: 0.75rem;
+  color: #64748B;
+}
+
+/* Confidence meter */
+.confidence-meter-wrap {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.confidence-pct-label {
+  font-weight: 600;
+  font-size: 0.825rem;
+  width: 32px;
+  text-align: right;
+  color: #334155;
+}
+
+.confidence-track {
+  width: 54px;
+  height: 5px;
+  background: #E2E8F0;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.confidence-bar {
+  height: 100%;
+  border-radius: 9999px;
+}
+
+.conf-high {
+  background: #10B981;
+}
+
+.conf-medium {
+  background: #F59E0B;
+}
+
+.conf-low {
+  background: #EF4444;
+}
+
+/* Urgency Status Badges */
+.urgency-saas-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.775rem;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.urgency-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+}
+
+.urgency-badge-high {
+  background: #FEF2F2;
+  color: #B91C1C;
+  border: 1px solid #FECACA;
+}
+
+.urgency-badge-high .urgency-dot {
+  background: #DC2626;
+}
+
+.urgency-badge-moderate {
+  background: #FFFBEB;
+  color: #B45309;
+  border: 1px solid #FDE68A;
+}
+
+.urgency-badge-moderate .urgency-dot {
+  background: #D97706;
+}
+
+.urgency-badge-low {
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+}
+
+.urgency-badge-low .urgency-dot {
+  background: #059669;
+}
+
+/* Doctor Review Status */
+.review-status-cell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.review-badge-completed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  background: #F0FDF4;
+  color: #15803D;
+  border: 1px solid #BBF7D0;
+  font-size: 0.75rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.review-badge-unreviewed {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  background: #FFF7ED;
+  color: #C2410C;
+  border: 1px solid #FFEDD5;
+  font-size: 0.75rem;
+  font-weight: 600;
+  width: fit-content;
+}
+
+.doctor-note-snippet {
+  font-size: 0.75rem;
+  color: #64748B;
+  max-width: 170px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* Table Actions */
+.table-actions-cell {
+  text-align: right;
+  white-space: nowrap;
+}
+
+.btn-table-review {
+  padding: 0.45rem 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  background: #7044D4;
+  color: #FFFFFF;
+  border: 1px solid #7044D4;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.15s ease-in-out;
+}
+
+.btn-table-review:hover {
+  background: #5B32BA;
+  border-color: #5B32BA;
+}
+
+.btn-table-view {
+  padding: 0.45rem 0.8rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: #FFFFFF;
+  color: #475569;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  text-decoration: none;
+  margin-left: 0.4rem;
+  display: inline-block;
+  transition: all 0.15s ease-in-out;
+}
+
+.btn-table-view:hover {
+  background: #F8FAFC;
+  border-color: #CBD5E1;
+  color: #0F172A;
+}
+
+/* Empty State */
+.saas-empty-state {
+  padding: 4rem 1.5rem;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+
+.empty-state-bubble {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #F5F3FF;
+  color: #7044D4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 1rem;
+}
+
+.empty-state-title {
+  font-size: 1.05rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 0.4rem 0;
+}
+
+.empty-state-desc {
+  font-size: 0.875rem;
+  color: #64748B;
+  margin: 0 0 1.25rem 0;
+  max-width: 420px;
+}
+
+/* ==========================================================================
+   Mobile Responsive Cards (Screens < 768px)
+   ========================================================================== */
+
+.clinician-mobile-list {
+  display: none;
+  padding: 1rem;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.mobile-case-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 12px;
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+
+.mobile-card-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-patient-line {
+  font-size: 0.85rem;
+  color: #475569;
+}
+
+.mobile-diagnosis-block {
+  background: #F8FAFC;
+  padding: 0.75rem;
+  border-radius: 8px;
+  border: 1px solid #F1F5F9;
+}
+
+.mobile-card-actions {
+  display: flex;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.mobile-card-actions button,
+.mobile-card-actions a {
+  flex: 1;
+  text-align: center;
+  justify-content: center;
+}
+
+/* ==========================================================================
+   Clinical Review Modal Dialog
+   ========================================================================== */
+
+.saas-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.45);
+  backdrop-filter: blur(4px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1050;
+  padding: 1.25rem;
+}
+
+.saas-modal-panel {
+  background: #FFFFFF;
+  width: 100%;
+  max-width: 600px;
+  border-radius: 18px;
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+  border: 1px solid #EDE8F5;
+  overflow: hidden;
+  animation: modalScaleUp 0.18s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes modalScaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.96) translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1) translateY(0);
+  }
+}
+
+.saas-modal-header {
+  padding: 1.25rem 1.5rem;
+  border-bottom: 1px solid #F1F5F9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #FAF9FE;
+}
+
+.saas-modal-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.saas-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: #94A3B8;
+  cursor: pointer;
+  padding: 0.25rem 0.5rem;
+  border-radius: 6px;
+  transition: all 0.15s;
+}
+
+.saas-modal-close:hover {
+  background: #F1F5F9;
+  color: #0F172A;
+}
+
+.saas-modal-body {
+  padding: 1.5rem;
+  max-height: 72vh;
+  overflow-y: auto;
+}
+
+.case-recap-banner {
+  background: #F8FAFC;
+  border: 1px solid #EDE8F5;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-bottom: 1.25rem;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  font-size: 0.85rem;
+}
+
+.recap-field {
+  display: flex;
+  flex-direction: column;
+}
+
+.recap-label {
+  font-size: 0.75rem;
+  color: #64748B;
+  font-weight: 500;
+  margin-bottom: 0.15rem;
+}
+
+.recap-value {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.saas-form-field {
+  margin-bottom: 1.25rem;
+}
+
+.saas-field-label {
+  display: block;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #1E293B;
+  margin-bottom: 0.45rem;
+}
+
+.saas-input-select,
+.saas-textarea {
+  width: 100%;
+  padding: 0.65rem 0.85rem;
+  border: 1px solid #CBD5E1;
+  border-radius: 10px;
+  font-size: 0.875rem;
+  background: #FFFFFF;
+  color: #0F172A;
+  outline: none;
+  font-family: inherit;
+  transition: all 0.15s;
+}
+
+.saas-input-select:focus,
+.saas-textarea:focus {
+  border-color: #7044D4;
+  box-shadow: 0 0 0 3px rgba(112, 68, 212, 0.08);
+}
+
+.saas-modal-footer {
+  padding: 1rem 1.5rem;
+  border-top: 1px solid #F1F5F9;
+  background: #FAF9FE;
+  display: flex;
+  justify-content: flex-end;
+  gap: 0.75rem;
+}
+
+/* ==========================================================================
+   Disease Incidence Telemetry Card
+   ========================================================================== */
+
+.clinician-analytics-section {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04);
+}
+
+.analytics-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.25rem;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.analytics-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0;
+}
+
+.distribution-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.25rem;
+}
+
+.distribution-item {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.distribution-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.825rem;
+}
+
+.distribution-track {
+  width: 100%;
+  height: 6px;
+  background: #F1F5F9;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.distribution-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background: #7044D4;
+  transition: width 0.3s ease;
+}
+
+.distribution-fill.fill-danger {
+  background: #DC2626;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .clinician-kpi-row {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .clinician-page-wrapper {
+    padding: 1.25rem 1rem 4rem;
+  }
+
+  .clinician-hero-header {
+    padding: 1.25rem 1.25rem;
+  }
+
+  .clinician-hero-title {
+    font-size: 1.35rem;
+  }
+
+  .clinician-kpi-row {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+
+  .clinician-controls-card {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .search-input-wrapper {
+    max-width: 100%;
+  }
+
+  .filter-segments-group {
+    justify-content: space-between;
+  }
+
+  .saas-table-responsive {
+    display: none;
+  }
+
+  .clinician-mobile-list {
+    display: flex;
+  }
+
+  .case-recap-banner {
+    grid-template-columns: 1fr;
+  }
+}

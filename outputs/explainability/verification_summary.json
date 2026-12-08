@@ -1,0 +1,170 @@
+{
+  "model_architecture": "mobilenet_v3_large",
+  "checkpoint": "best.pt",
+  "model_version": "m1_mobilenetv3_class_weighted@e8a79e4db42e",
+  "classes": [
+    "ACK",
+    "BCC",
+    "MEL",
+    "NEV",
+    "SCC",
+    "SEK"
+  ],
+  "gradcam_samples": [
+    {
+      "sample_index": 1,
+      "image_id": "PAT_966_1825_584.png",
+      "true_diagnostic": "MEL",
+      "predicted_class": "ACK",
+      "confidence": 0.751,
+      "triage_tier": "Moderate Priority",
+      "top_3_predictions": [
+        {
+          "class_name": "ACK",
+          "score": 0.751
+        },
+        {
+          "class_name": "SEK",
+          "score": 0.1208
+        },
+        {
+          "class_name": "BCC",
+          "score": 0.0924
+        }
+      ],
+      "composite_file": "gradcam_sample_1_MEL_pred_ACK.png",
+      "cam_min": 0.0,
+      "cam_max": 1.0,
+      "cam_mean": 0.14391355216503143,
+      "is_blank": false,
+      "is_saturated": false,
+      "aligned": true
+    },
+    {
+      "sample_index": 2,
+      "image_id": "PAT_46_881_939.png",
+      "true_diagnostic": "BCC",
+      "predicted_class": "ACK",
+      "confidence": 0.9092,
+      "triage_tier": "Moderate Priority",
+      "top_3_predictions": [
+        {
+          "class_name": "ACK",
+          "score": 0.9092
+        },
+        {
+          "class_name": "BCC",
+          "score": 0.0756
+        },
+        {
+          "class_name": "SCC",
+          "score": 0.01
+        }
+      ],
+      "composite_file": "gradcam_sample_2_BCC_pred_ACK.png",
+      "cam_min": 0.0,
+      "cam_max": 1.0,
+      "cam_mean": 0.18213655054569244,
+      "is_blank": false,
+      "is_saturated": false,
+      "aligned": true
+    },
+    {
+      "sample_index": 3,
+      "image_id": "PAT_380_1540_959.png",
+      "true_diagnostic": "SCC",
+      "predicted_class": "ACK",
+      "confidence": 0.5379,
+      "triage_tier": "Moderate Priority",
+      "top_3_predictions": [
+        {
+          "class_name": "ACK",
+          "score": 0.5379
+        },
+        {
+          "class_name": "BCC",
+          "score": 0.3795
+        },
+        {
+          "class_name": "SCC",
+          "score": 0.0639
+        }
+      ],
+      "composite_file": "gradcam_sample_3_SCC_pred_ACK.png",
+      "cam_min": 0.0,
+      "cam_max": 0.9999999403953552,
+      "cam_mean": 0.2894911468029022,
+      "is_blank": false,
+      "is_saturated": false,
+      "aligned": true
+    },
+    {
+      "sample_index": 4,
+      "image_id": "PAT_705_4015_413.png",
+      "true_diagnostic": "ACK",
+      "predicted_class": "ACK",
+      "confidence": 0.8686,
+      "triage_tier": "Moderate Priority",
+      "top_3_predictions": [
+        {
+          "class_name": "ACK",
+          "score": 0.8686
+        },
+        {
+          "class_name": "SEK",
+          "score": 0.1119
+        },
+        {
+          "class_name": "SCC",
+          "score": 0.0102
+        }
+      ],
+      "composite_file": "gradcam_sample_4_ACK_pred_ACK.png",
+      "cam_min": 0.0,
+      "cam_max": 0.9999999403953552,
+      "cam_mean": 0.35256892442703247,
+      "is_blank": false,
+      "is_saturated": false,
+      "aligned": true
+    },
+    {
+      "sample_index": 5,
+      "image_id": "PAT_1453_1567_250.png",
+      "true_diagnostic": "NEV",
+      "predicted_class": "NEV",
+      "confidence": 0.3371,
+      "triage_tier": "Low Priority",
+      "top_3_predictions": [
+        {
+          "class_name": "NEV",
+          "score": 0.3371
+        },
+        {
+          "class_name": "ACK",
+          "score": 0.2403
+        },
+        {
+          "class_name": "SEK",
+          "score": 0.1694
+        }
+      ],
+      "composite_file": "gradcam_sample_5_NEV_pred_NEV.png",
+      "cam_min": 0.0,
+      "cam_max": 0.9999998807907104,
+      "cam_mean": 0.16005957126617432,
+      "is_blank": false,
+      "is_saturated": false,
+      "aligned": true
+    }
+  ],
+  "calibration": {
+    "fitted_temperature": 1.0,
+    "test_accuracy": 0.6145,
+    "validation_uncalibrated_ece": 0.0891,
+    "test_uncalibrated_ece": 0.0775,
+    "test_uncalibrated_mce": 0.2911,
+    "test_calibrated_ece": 0.0775,
+    "test_calibrated_mce": 0.2911,
+    "reliability_plot": "reliability_diagram.png"
+  }
+}

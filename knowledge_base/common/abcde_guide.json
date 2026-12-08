@@ -1,0 +1,96 @@
+{
+  "schema_version": "1.0.0",
+  "topic_id": "abcde_guide",
+  "title": "ABCDE Melanoma Early Detection Guide",
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "criteria": [
+    {
+      "letter": "A",
+      "name": "Asymmetry",
+      "description": "One half of the mole or spot does not match the other half in shape or contour.",
+      "source_ids": [
+        "AAD_ABCDES",
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "letter": "B",
+      "name": "Border",
+      "description": "The edges are irregular, ragged, notched, blurred, or poorly defined.",
+      "source_ids": [
+        "AAD_ABCDES",
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "letter": "C",
+      "name": "Color",
+      "description": "The color is not uniform; shades of tan, brown, black, white, red, or blue may be present.",
+      "source_ids": [
+        "AAD_ABCDES",
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "letter": "D",
+      "name": "Diameter",
+      "description": "The spot is typically larger than 6 mm (about the size of a pencil eraser), although melanomas can be smaller when detected early.",
+      "source_ids": [
+        "AAD_ABCDES",
+        "NHS_MEL_SYMPTOMS"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "letter": "E",
+      "name": "Evolving",
+      "description": "The mole is changing in size, shape, color, or elevation, or new symptoms develop such as itching, tenderness, or bleeding.",
+      "source_ids": [
+        "AAD_ABCDES",
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_fact"
+    }
+  ],
+  "clinical_guidance": [
+    {
+      "text": "If a spot exhibits any of the ABCDE criteria, make an appointment with a board-certified dermatologist for a comprehensive skin examination.",
+      "source_ids": [
+        "AAD_MEL_SYMPTOMS",
+        "AAD_ABCDES"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "text": "The ABCDE rule does not catch every melanoma: nodular melanomas may present with EFG signs (elevated, firm, growing), and amelanotic melanomas lack dark pigment.",
+      "source_ids": [
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "text": "Cancer Research UK notes that melanoma on brown or black skin may not show classic ABCD signs, and tends to develop on palms, soles, or under nails.",
+      "source_ids": [
+        "CRUK_MEL_SYMPTOMS",
+        "AAD_MEL_SYMPTOMS"
+      ],
+      "claim_type": "sourced_fact"
+    }
+  ],
+  "gaps": [
+    {
+      "type": "gap",
+      "text": "Need clinical consensus on whether to include the 'ugly duckling' sign directly inside the ABCDE mnemonic card.",
+      "action": "Dermatologist review."
+    }
+  ],
+  "review_items": [
+    "Confirm phrasing of the EFG criteria for nodular melanoma in consumer-facing educational material."
+  ]
+}

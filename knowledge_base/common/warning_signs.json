@@ -1,0 +1,84 @@
+{
+  "schema_version": "1.0.0",
+  "topic_id": "warning_signs",
+  "title": "General Skin Cancer Warning Signs",
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "signs": [
+    {
+      "title": "Changing Moles or Spots",
+      "description": "Any spot or mole that changes in size, shape, color, elevation, or texture over weeks or months.",
+      "source_ids": [
+        "AAD_MEL_SYMPTOMS",
+        "NHS_MEL_SYMPTOMS",
+        "NCI_MOLES"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "title": "Persistent Non-Healing Sores",
+      "description": "A sore, scab, or spot that bleeds, oozes, hurts, itches, or fails to heal completely within 4 weeks (or heals and returns in the same location).",
+      "source_ids": [
+        "NHS_NONMEL_WIDGET",
+        "AAD_BCC_SYMPTOMS"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "title": "The 'Ugly Duckling' Sign",
+      "description": "A mole or lesion that looks visibly different, darker, larger, or more irregular than all other spots on the body.",
+      "source_ids": [
+        "AAD_MEL_SYMPTOMS"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "title": "New Growths Appearing in Adulthood",
+      "description": "New growths that appear after the age of 30, especially on chronically sun-exposed areas such as face, ears, neck, hands, and forearms.",
+      "source_ids": [
+        "NIDIRECT_MOLES",
+        "AAD_MEL_SYMPTOMS"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "title": "Subungual and Acral Pigmentation",
+      "description": "A dark vertical stripe beneath a fingernail or toenail, or dark pigmentation on the palms or soles, especially in skin of colour.",
+      "source_ids": [
+        "AAD_MEL_SYMPTOMS",
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_fact"
+    }
+  ],
+  "limitations": [
+    {
+      "text": "Many skin cancers are completely painless and asymptomatic in early stages.",
+      "source_ids": [
+        "AAD_BCC_SYMPTOMS",
+        "AAD_MEL_SYMPTOMS"
+      ],
+      "claim_type": "sourced_fact"
+    },
+    {
+      "text": "Skin cancer cannot be ruled out by visual appearance alone; only clinical inspection and biopsy can establish a definitive diagnosis.",
+      "source_ids": [
+        "AAD_BCC_SYMPTOMS",
+        "AAD_BCC_OVERVIEW"
+      ],
+      "claim_type": "sourced_guidance"
+    }
+  ],
+  "gaps": [
+    {
+      "type": "gap",
+      "text": "Standard frequency for patient self-skin examination varies across retrieved literature (monthly vs every few months).",
+      "action": "Dermatologist review to standardize frequency recommendation."
+    }
+  ],
+  "review_items": [
+    "Review clarity of the 'ugly duckling' sign for lay users without medical training."
+  ]
+}

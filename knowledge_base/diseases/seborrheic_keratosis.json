@@ -1,0 +1,271 @@
+{
+  "schema_version": "1.0.0",
+  "disease_id": "seborrheic_keratosis",
+  "display_name": "Seborrheic Keratosis (SEK)",
+  "dataset": {
+    "name": "PAD-UFES-20",
+    "label_code": "SEK",
+    "in_dataset": true,
+    "label_summary": "Seborrheic keratosis only in PAD-UFES-20 (not an umbrella category). May carry a clinical rather than biopsy diagnosis.",
+    "broad_category": false,
+    "refs": [
+      "PAD_MENDELEY",
+      "PAD_ISIC"
+    ]
+  },
+  "clinical_category": "Benign Keratinocyte Lesion",
+  "triage_priority": "Low Priority",
+  "synonyms": [
+    {
+      "term": "seborrhoeic keratosis (most common specific type)",
+      "source_ids": [
+        "DN_SK_LEGACY",
+        "AAD_SK_A_TO_Z"
+      ]
+    },
+    {
+      "term": "basal cell papilloma",
+      "source_ids": [
+        "DN_SK_LEGACY"
+      ]
+    },
+    {
+      "term": "senile wart",
+      "source_ids": [
+        "DN_SK_LEGACY"
+      ]
+    }
+  ],
+  "nature": "Common benign (non-cancerous) skin growth (warty or stuck-on appearance); not a skin cancer.",
+  "nature_refs": [
+    "DN_SK_PRO"
+  ],
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "DermNet explains that 'benign keratosis' is a broader descriptive term that includes seborrhoeic keratosis and related scaly lesions such as solar lentigo (a flat sun-related brown spot).",
+        "source_ids": [
+          "DN_SK_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Seborrhoeic keratosis (SK) is the most common specific lesion in this group. The AAD describes it as a common, harmless growth that can look like a wart, an actinic keratosis or skin cancer, usually appearing in middle age or later.",
+        "source_ids": [
+          "AAD_SK_A_TO_Z"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet describes SK as a harmless warty spot that is a common sign of skin ageing; some people have hundreds. The precise cause is not known.",
+        "source_ids": [
+          "DN_SK_LEGACY",
+          "DN_SK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet states seborrhoeic keratoses are not premalignant tumours.",
+        "source_ids": [
+          "DN_SK_LEGACY"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "appearance": [
+      {
+        "text": "The details below describe seborrhoeic keratosis only; other lesions in this umbrella label (such as solar lentigo or lichen-planus-like keratosis) look different and were not covered by the retrieved sources.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      },
+      {
+        "text": "The AAD notes an SK can grow quite thick and have a warty surface.",
+        "source_ids": [
+          "AAD_SK_SHORT"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet describes SKs as appearing to stick on to the skin surface like barnacles, with a highly variable appearance.",
+        "source_ids": [
+          "DN_SK_LEGACY",
+          "DN_SK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Mayo Clinic describes brown, black or light tan growths with a waxy, scaly, slightly raised look, occurring singly or in clusters, commonly on the face, chest, shoulders or back.",
+        "source_ids": [
+          "MAYO_SK_QA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes SKs can arise on any area of skin, covered or uncovered, except the palms and soles, and do not arise from mucous membranes.",
+        "source_ids": [
+          "DN_SK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "risk_factors": [
+      {
+        "text": "DermNet notes the precise cause is not known, that SKs become more numerous with time, and that some people inherit a tendency to develop very many.",
+        "source_ids": [
+          "DN_SK",
+          "DN_SK_LEGACY"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Mayo Clinic notes genetics seem to play a role for some people and that SKs do not appear to be related to sun exposure or other environmental factors.",
+        "source_ids": [
+          "MAYO_SK_QA"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "warning_signs": [
+      {
+        "text": "DermNet notes SKs may resemble skin cancers such as basal cell carcinoma, squamous cell carcinoma or melanoma, and that skin cancer may by chance arise within or collide with an SK.",
+        "source_ids": [
+          "DN_SK_LEGACY",
+          "DN_SK_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Harvard Health advises seeing a health professional about unusual skin growths, about existing growths that start to change appearance, and if multiple SKs develop suddenly.",
+        "source_ids": [
+          "HARVARD_SK"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "Mayo Clinic advises seeing a clinician if many growths appear over a short time, or if there are suspicious changes such as sores or growths that grow rapidly, bleed and do not heal.",
+        "source_ids": [
+          "MAYO_SK_QA"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "DermNet notes that very rarely, eruptive (sudden, numerous) seborrhoeic keratoses can denote an underlying internal cancer, and that eruptive or irritated SKs can also follow some medications.",
+        "source_ids": [
+          "DN_SK_PRO",
+          "DN_SK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "when_to_seek_evaluation": [
+      {
+        "text": "The AAD notes that SKs can sometimes look like skin cancer, and that when they do, a dermatologist removes the growth so it can be examined under a microscope, which is the only way to tell for sure.",
+        "source_ids": [
+          "AAD_SK_DX"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "Harvard Health and Mayo Clinic advise professional evaluation of growths that change, grow rapidly, bleed, do not heal, or appear suddenly in large numbers.",
+        "source_ids": [
+          "HARVARD_SK",
+          "MAYO_SK_QA"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "DermNet lists reasons people have an SK looked at or removed as being unsightly, itchy, or catching on clothing.",
+        "source_ids": [
+          "DN_SK_LEGACY"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "general_precautions": [
+      {
+        "text": "Because SKs can resemble skin cancers, a growth should not be assumed harmless on appearance alone; a clinician decides whether examination of removed tissue is needed.",
+        "source_ids": [
+          "AAD_SK_DX",
+          "DN_SK_LEGACY"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ],
+    "sun_protection": [
+      {
+        "text": "No retrieved source established a link between sun exposure and seborrhoeic keratosis (Mayo Clinic states no clear link). General sun-protection guidance for overall skin health is in the common file.",
+        "source_ids": [
+          "MAYO_SK_QA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "For full sun-protection guidance see common/sun_protection.json.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ],
+    "patient_education": [
+      {
+        "text": "SKs are usually diagnosed by a clinician from their appearance; DermNet notes that if doubt remains, a biopsy may be done.",
+        "source_ids": [
+          "DN_SK",
+          "DN_SK_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "lookalikes_and_limits": [
+      {
+        "text": "DermNet notes solar lentigo can be difficult to distinguish from a flat seborrhoeic keratosis.",
+        "source_ids": [
+          "DN_SK_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet lists seborrhoeic keratosis among conditions that can mimic melanoma.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD notes SKs can look like warts, actinic keratoses or skin cancer.",
+        "source_ids": [
+          "AAD_SK_A_TO_Z"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "A 'benign keratosis' output from an image-analysis model must never be presented as reassurance that a lesion is harmless.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "type": "gap",
+      "text": "The AAD's SK 'tips for managing' text (see a dermatologist if the growth grows quickly, turns black, itches or bleeds) was seen only in a third-party reproduction and was NOT used as an AAD citation; Harvard Health and Mayo Clinic statements were used instead.",
+      "action": "Open the AAD SK pages and confirm wording."
+    },
+    {
+      "type": "url_caveat",
+      "text": "Search results tagged some AAD seborrheic keratosis text with unrelated AAD URLs (for example a seborrheic dermatitis URL). Only URLs whose own excerpt showed the cited text are used.",
+      "action": "Manually confirm the three AAD SK URLs resolve to the expected SK pages."
+    },
+    {
+      "type": "gap",
+      "text": "Mayo Clinic's statement that SKs are not clearly sun-related was not cross-checked with a second source.",
+      "action": "Dermatologist review."
+    }
+  ],
+  "review_items": [
+    "Confirm acceptable plain-language wording for 'benign' in the class name to prevent false reassurance."
+  ]
+}

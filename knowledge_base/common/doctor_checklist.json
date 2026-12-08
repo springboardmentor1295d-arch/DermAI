@@ -1,0 +1,71 @@
+{
+  "schema_version": "1.0.0",
+  "topic_id": "doctor_checklist",
+  "title": "Dermatologist Visit Preparation Checklist",
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "checklist_items": [
+    {
+      "category": "Medical Information",
+      "item": "List of current medications, prescription creams, vitamins, supplements, and blood thinners.",
+      "source_ids": [
+        "AAD_BCC_OVERVIEW"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "category": "Personal & Family History",
+      "item": "Details of any personal or family history of skin cancer, melanoma, or numerous atypical moles.",
+      "source_ids": [
+        "NHSW_MEL",
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "category": "Lesion Timeline",
+      "item": "When the spot was first noticed, and any observed changes in size, color, shape, bleeding, or itching.",
+      "source_ids": [
+        "NHSW_MEL",
+        "NIDIRECT_MOLES"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "category": "Visual Records",
+      "item": "Previous clear photographs of the lesion to help the clinician evaluate lesion evolution over time.",
+      "source_ids": [
+        "DN_MELANOMA"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "category": "Examination Preparation",
+      "item": "Remove makeup, facial moisturizers, and nail polish before the visit to allow unobstructed full-skin examination.",
+      "source_ids": [
+        "AAD_MEL_SYMPTOMS"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "category": "Questions to Ask",
+      "item": "Prepare questions regarding whether dermoscopy or a skin biopsy is recommended for suspicious spots.",
+      "source_ids": [
+        "AAD_BCC_OVERVIEW"
+      ],
+      "claim_type": "sourced_guidance"
+    }
+  ],
+  "gaps": [
+    {
+      "type": "gap",
+      "text": "Specific printable format and clinician intake form alignment not verified with clinic workflow.",
+      "action": "Clinical workflow coordinator to review."
+    }
+  ],
+  "review_items": [
+    "Verify that blood thinner notation is sufficiently emphasized before potential biopsy procedures."
+  ]
+}

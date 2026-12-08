@@ -1,0 +1,128 @@
+[
+  {
+    "diag": "MEL",
+    "img_id": "PAT_340_714_68.png",
+    "path": "data/raw/pad_ufes_20\\imgs_part_1\\PAT_340_714_68.png",
+    "true_class": "MEL",
+    "pred_class": "MEL",
+    "confidence": 0.9767,
+    "top_3": [
+      "MEL:0.98",
+      "NEV:0.01",
+      "SEK:0.00"
+    ],
+    "q_status": "acceptable_quality",
+    "blur_score": 37.626,
+    "biopsed": true,
+    "region": "BACK",
+    "age": 54,
+    "gender": "FEMALE",
+    "is_match": true,
+    "demo_filename": "01_demo_MEL_melanoma.png"
+  },
+  {
+    "diag": "BCC",
+    "img_id": "PAT_168_1486_97.png",
+    "path": "data/raw/pad_ufes_20\\imgs_part_1\\PAT_168_1486_97.png",
+    "true_class": "BCC",
+    "pred_class": "BCC",
+    "confidence": 0.9451,
+    "top_3": [
+      "BCC:0.95",
+      "SCC:0.03",
+      "NEV:0.01"
+    ],
+    "q_status": "good_quality",
+    "blur_score": 998.379,
+    "biopsed": true,
+    "region": "BACK",
+    "age": 51,
+    "gender": "MALE",
+    "is_match": true,
+    "demo_filename": "02_demo_BCC_basal_cell_carcinoma.png"
+  },
+  {
+    "diag": "SCC",
+    "img_id": "PAT_549_1043_36.png",
+    "path": "data/raw/pad_ufes_20\\imgs_part_1\\PAT_549_1043_36.png",
+    "true_class": "SCC",
+    "pred_class": "SCC",
+    "confidence": 0.7037,
+    "top_3": [
+      "SCC:0.70",
+      "BCC:0.16",
+      "ACK:0.13"
+    ],
+    "q_status": "good_quality",
+    "blur_score": 125.401,
+    "biopsed": true,
+    "region": "NECK",
+    "age": 85,
+    "gender": "MALE",
+    "is_match": true,
+    "demo_filename": "03_demo_SCC_squamous_cell_carcinoma.png"
+  },
+  {
+    "diag": "ACK",
+    "img_id": "PAT_705_4015_413.png",
+    "path": "data/raw/pad_ufes_20\\imgs_part_2\\PAT_705_4015_413.png",
+    "true_class": "ACK",
+    "pred_class": "ACK",
+    "confidence": 0.8686,
+    "top_3": [
+      "ACK:0.87",
+      "SEK:0.11",
+      "SCC:0.01"
+    ],
+    "q_status": "good_quality",
+    "blur_score": 48.783,
+    "biopsed": false,
+    "region": "FOREARM",
+    "age": 58,
+    "gender": "FEMALE",
+    "is_match": true,
+    "demo_filename": "04_demo_ACK_actinic_keratosis.png"
+  },
+  {
+    "diag": "NEV",
+    "img_id": "PAT_1109_437_254.png",
+    "path": "data/raw/pad_ufes_20\\imgs_part_3\\PAT_1109_437_254.png",
+    "true_class": "NEV",
+    "pred_class": "NEV",
+    "confidence": 0.9893,
+    "top_3": [
+      "NEV:0.99",
+      "SEK:0.01",
+      "MEL:0.00"
+    ],
+    "q_status": "good_quality",
+    "blur_score": 521.061,
+    "biopsed": false,
+    "region": "CHEST",
+    "age": 36,
+    "gender": NaN,
+    "is_match": true,
+    "demo_filename": "05_demo_NV_melanocytic_nevus.png"
+  },
+  {
+    "diag": "SEK",
+    "img_id": "PAT_1582_2574_890.png",
+    "path": "data/raw/pad_ufes_20\\imgs_part_3\\PAT_1582_2574_890.png",
+    "true_class": "SEK",
+    "pred_class": "SEK",
+    "confidence": 0.8111,
+    "top_3": [
+      "SEK:0.81",
+      "ACK:0.06",
+      "MEL:0.05"
+    ],
+    "q_status": "good_quality",
+    "blur_score": 645.593,
+    "biopsed": false,
+    "region": "FACE",
+    "age": 76,
+    "gender": NaN,
+    "is_match": true,
+    "demo_filename": "06_demo_SEK_seborrheic_keratosis.png"
+  }
+]

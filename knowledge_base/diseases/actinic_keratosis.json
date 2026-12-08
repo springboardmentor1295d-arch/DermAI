@@ -1,0 +1,282 @@
+{
+  "schema_version": "1.0.0",
+  "disease_id": "actinic_keratosis",
+  "display_name": "Actinic Keratosis (AK)",
+  "dataset": {
+    "name": "PAD-UFES-20",
+    "label_code": "ACK",
+    "in_dataset": true,
+    "label_summary": "Actinic keratosis only. In PAD-UFES-20, Bowen's disease (SCC in situ) is grouped with SCC, not with ACK. May carry a clinical rather than biopsy diagnosis.",
+    "broad_category": false,
+    "refs": [
+      "PAD_MENDELEY",
+      "PAD_ISIC"
+    ]
+  },
+  "clinical_category": "Pre-cancerous Keratinocyte Lesion",
+  "triage_priority": "Moderate Priority",
+  "synonyms": [
+    {
+      "term": "solar keratosis",
+      "source_ids": [
+        "DN_AK_PRO",
+        "NHS_AK"
+      ]
+    }
+  ],
+  "nature": "Common precancerous (pre-malignant) skin lesion caused by long-term sun damage; not itself classed as skin cancer by the NHS.",
+  "nature_refs": [
+    "AAD_AK_SPOT",
+    "NHS_AK",
+    "DN_AK_PRO"
+  ],
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "The AAD describes actinic keratoses (AKs) as precancerous growths; some turn into a type of skin cancer called squamous cell carcinoma (SCC).",
+        "source_ids": [
+          "AAD_AK_SPOT"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The NHS describes AKs as dry, scaly patches of sun-damaged skin that are not usually serious but have a small chance of becoming skin cancer.",
+        "source_ids": [
+          "NHS_AK",
+          "NHSW_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet describes AK as a precancerous scaly spot on sun-damaged skin that may be considered an early form of cutaneous squamous cell carcinoma.",
+        "source_ids": [
+          "DN_AK_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes the main concern is that AKs indicate an increased risk of developing cutaneous squamous cell carcinoma.",
+        "source_ids": [
+          "DN_AK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "appearance": [
+      {
+        "text": "AKs often begin as a rough-feeling patch of skin; the AAD notes you can often feel an AK before you see it, and a rough patch may be painful when rubbed.",
+        "source_ids": [
+          "AAD_AK_SYMPTOMS",
+          "AAD_AK_SPOT"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD lists rough, scaly bumps that may look like pimples; a raised rough patch that may be red, pink, skin-coloured or gray; and a horn-like growth.",
+        "source_ids": [
+          "AAD_AK_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The NHS describes patches that feel dry, rough and scaly like sandpaper, usually 1-2 cm, skin-coloured or pink to red to brown, sometimes itchy.",
+        "source_ids": [
+          "NHS_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Location: AKs usually appear on frequently sun-exposed skin such as the face, hands and arms, ears, scalp and legs. On the lip, a white rough patch or dry, easily cracked lips can be a sign.",
+        "source_ids": [
+          "NHS_AK",
+          "NHS_AK_WIDGET",
+          "AAD_AK_SPOT"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "risk_factors": [
+      {
+        "text": "AKs are caused by sun exposure over many years. DermNet attributes them to UV (UVB) damage to skin-cell DNA.",
+        "source_ids": [
+          "BSF_AK",
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet lists long hours spent outdoors for work or recreation, living in the tropics or subtropics, and a defective immune system as predisposing factors; poor immune function (from ageing, predisposing disease or certain drugs) makes AKs more likely.",
+        "source_ids": [
+          "DN_AK_PRO",
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The British Skin Foundation notes that people who burn easily, with red or fair hair, blue eyes and freckles, are at higher risk, as are people with albinism or xeroderma pigmentosum and people on immunosuppressive drugs.",
+        "source_ids": [
+          "BSF_AK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "warning_signs": [
+      {
+        "text": "The NHS (via NHS Wales) lists a patch that begins to bleed, gets bigger, changes colour, feels tender or develops into a lump, and a patch on the lips, as changes that should be checked in case of something more serious such as skin cancer.",
+        "source_ids": [
+          "NHSW_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet describes a tender, thickened, ulcerated or enlarging AK as suspicious for evolution to squamous cell carcinoma.",
+        "source_ids": [
+          "DN_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD notes that horn-like growths are more likely to turn into skin cancer.",
+        "source_ids": [
+          "AAD_AK_SPOT"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "when_to_seek_evaluation": [
+      {
+        "text": "The AAD states that a dermatologist should examine all AKs and that anything that looks or feels like an AK should be seen by a dermatologist.",
+        "source_ids": [
+          "AAD_AK_SPOT"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The NHS advises seeing a GP about new patches on the skin and about a patch that bleeds, gets bigger, changes colour, feels tender or becomes a lump, or appears on the lips.",
+        "source_ids": [
+          "NHS_AK_WIDGET",
+          "NHSW_AK"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "NI Direct (adapted from NHS content) notes AKs can look similar to warts or skin cancer and can be hard to tell apart without examination.",
+        "source_ids": [
+          "NIDIRECT_AK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "general_precautions": [
+      {
+        "text": "NHS Wales states it is important to avoid further sun damage if you have AKs, to help prevent new patches and lower the chance of skin cancer.",
+        "source_ids": [
+          "NHSW_AK"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "DermNet notes people with AKs are also at risk of other sun-related skin cancers, including basal cell carcinoma and melanoma.",
+        "source_ids": [
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The British Skin Foundation notes that having AKs indicates sun damage to the skin and that more can develop in future.",
+        "source_ids": [
+          "BSF_AK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "sun_protection": [
+      {
+        "text": "NI Direct (adapted from NHS content) advises protecting skin from the sun with clothes and a hat, and notes this may reduce new patches and skin cancer risk.",
+        "source_ids": [
+          "NIDIRECT_AK"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The AAD advises broad-spectrum, water-resistant sunscreen with SPF 30 or higher on skin not covered by clothing, reapplied about every 2 hours.",
+        "source_ids": [
+          "AAD_SUN_PRACTICE"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "For full sun-protection guidance see common/sun_protection.json.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ],
+    "patient_education": [
+      {
+        "text": "Sources agree the chance that any single AK progresses to SCC is small and higher in people with many AKs, but published numbers differ between sources (see known conflicts), so this knowledge base does not quote a single percentage.",
+        "source_ids": [
+          "NHS_AK",
+          "BSF_AK",
+          "DN_AK_SOLAR"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The British Skin Foundation notes AKs are usually diagnosed from their appearance by a GP or dermatologist.",
+        "source_ids": [
+          "BSF_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes that a biopsy is occasionally needed, for example to exclude SCC.",
+        "source_ids": [
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "lookalikes_and_limits": [
+      {
+        "text": "AKs can look like warts or skin cancer; NI Direct (adapted from NHS) notes it can be hard to tell.",
+        "source_ids": [
+          "NIDIRECT_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD notes that seborrheic keratoses, which are harmless, can resemble actinic keratoses.",
+        "source_ids": [
+          "AAD_SK_A_TO_Z"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet lists pigmented actinic keratosis among conditions that can mimic melanoma.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "type": "conflict",
+      "text": "Estimates of AK-to-SCC progression differ: NI Direct (adapted from NHS) cites roughly 1 in 10 within 10 years for people with several patches; DermNet's legacy page says about 10-15% for people with more than 10 AKs and that solitary AKs rarely progress; other literature cites different figures. The KB gives no single number.",
+      "action": "Dermatologist to decide whether any figure should be shown."
+    },
+    {
+      "type": "gap",
+      "text": "NHS AK page was seen only as excerpts; the 'bleeds / gets bigger / changes colour / tender / lump / lips' list was taken from the NHS Wales adaptation.",
+      "action": "Open https://www.nhs.uk/conditions/actinic-keratoses/ and confirm wording."
+    }
+  ],
+  "review_items": [
+    "Whether to describe AK as 'precancer' to lay users (AAD, DermNet, BSF) versus 'not classed as skin cancer' (NHS)."
+  ]
+}

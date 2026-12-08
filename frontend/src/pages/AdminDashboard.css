@@ -1,0 +1,710 @@
+/* ==========================================================================
+   Admin Dashboard - Executive Healthcare SaaS Governance
+   ========================================================================== */
+
+.admin-page-wrapper {
+  min-height: 100vh;
+  background-color: #FAFAFE;
+  padding: 2rem 1.5rem 5rem;
+  color: #1E1B4B;
+  font-family: inherit;
+}
+
+.admin-content-container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+/* Page Header */
+.admin-hero-header {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 16px;
+  padding: 1.75rem 2rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04), 0 1px 2px -1px rgba(112, 68, 212, 0.02);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.admin-hero-title-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+}
+
+.admin-category-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #DC2626;
+  background: #FEF2F2;
+  border: 1px solid #FEE2E2;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  width: fit-content;
+}
+
+.admin-category-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #DC2626;
+}
+
+.admin-hero-title {
+  font-size: 1.65rem;
+  font-weight: 700;
+  color: #0F172A;
+  letter-spacing: -0.02em;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.admin-governance-chip {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #7044D4;
+  background: #F5F3FF;
+  border: 1px solid #DDD6FE;
+  padding: 0.2rem 0.6rem;
+  border-radius: 9999px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.admin-hero-desc {
+  color: #64748B;
+  font-size: 0.925rem;
+  margin: 0;
+  max-width: 680px;
+  line-height: 1.5;
+}
+
+.admin-hero-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+}
+
+/* System Services Status Ribbon */
+.admin-health-ribbon {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 12px;
+  padding: 0.9rem 1.5rem;
+  margin-bottom: 1.75rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.03);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.health-status-group {
+  display: flex;
+  align-items: center;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.health-status-label {
+  font-size: 0.825rem;
+  font-weight: 600;
+  color: #475569;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.health-service-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.825rem;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 9999px;
+}
+
+.health-pill-ok {
+  background: #ECFDF5;
+  color: #065F46;
+  border: 1px solid #A7F3D0;
+}
+
+.health-pill-down {
+  background: #FEF2F2;
+  color: #991B1B;
+  border: 1px solid #FECACA;
+}
+
+.pulse-dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #10B981;
+  box-shadow: 0 0 0 2px rgba(16, 185, 129, 0.2);
+}
+
+.health-pill-down .pulse-dot {
+  background: #EF4444;
+  box-shadow: 0 0 0 2px rgba(239, 68, 68, 0.2);
+}
+
+.health-meta-group {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  font-size: 0.825rem;
+  color: #64748B;
+  flex-wrap: wrap;
+}
+
+.health-meta-item strong {
+  color: #0F172A;
+}
+
+/* KPI Metrics Grid */
+.admin-kpi-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.25rem;
+  margin-bottom: 1.75rem;
+}
+
+.admin-kpi-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 14px;
+  padding: 1.35rem 1.25rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04);
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+}
+
+.admin-kpi-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(112, 68, 212, 0.07);
+  border-color: #DDD6FE;
+}
+
+/* Navigation Segmented Tabs */
+.admin-tabs-bar {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+  background: #F1F5F9;
+  padding: 0.3rem;
+  border-radius: 12px;
+  width: fit-content;
+  max-width: 100%;
+  overflow-x: auto;
+}
+
+.admin-tab-button {
+  padding: 0.55rem 1.25rem;
+  font-size: 0.875rem;
+  font-weight: 500;
+  border: none;
+  background: transparent;
+  color: #64748B;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  white-space: nowrap;
+}
+
+.admin-tab-button:hover {
+  color: #0F172A;
+}
+
+.admin-tab-button.active {
+  background: #FFFFFF;
+  color: #7044D4;
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+}
+
+/* User Management Toolbar & Table */
+.admin-table-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04);
+  overflow: hidden;
+  margin-bottom: 2rem;
+}
+
+.admin-table-toolbar {
+  padding: 1.15rem 1.5rem;
+  border-bottom: 1px solid #F1F5F9;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.admin-search-wrapper {
+  position: relative;
+  flex: 1;
+  min-width: 260px;
+  max-width: 380px;
+}
+
+.admin-search-icon {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #94A3B8;
+  pointer-events: none;
+}
+
+.admin-search-input {
+  width: 100%;
+  padding: 0.6rem 2.2rem 0.6rem 2.65rem;
+  font-size: 0.875rem;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  background: #F8FAFC;
+  color: #0F172A;
+  outline: none;
+  transition: all 0.15s;
+}
+
+.admin-search-input:focus {
+  background: #FFFFFF;
+  border-color: #7044D4;
+  box-shadow: 0 0 0 3px rgba(112, 68, 212, 0.08);
+}
+
+.admin-search-clear {
+  position: absolute;
+  right: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  background: transparent;
+  border: none;
+  color: #94A3B8;
+  cursor: pointer;
+  padding: 0.2rem;
+  font-size: 0.85rem;
+}
+
+.admin-filter-group {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.admin-select {
+  padding: 0.5rem 0.85rem;
+  font-size: 0.825rem;
+  font-weight: 500;
+  border: 1px solid #E2E8F0;
+  border-radius: 10px;
+  background: #F8FAFC;
+  color: #334155;
+  outline: none;
+  cursor: pointer;
+}
+
+.admin-select:focus {
+  border-color: #7044D4;
+  background: #FFFFFF;
+}
+
+.admin-medical-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 0.875rem;
+}
+
+.admin-medical-table th {
+  padding: 0.85rem 1.25rem;
+  background: #F8FAFC;
+  color: #64748B;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  border-bottom: 1px solid #E2E8F0;
+  white-space: nowrap;
+}
+
+.admin-medical-table td {
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #F1F5F9;
+  vertical-align: middle;
+}
+
+.admin-medical-table tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.admin-medical-table tbody tr:hover {
+  background-color: #FBFBFF;
+}
+
+.admin-medical-table tbody tr:last-child td {
+  border-bottom: none;
+}
+
+/* User Identity Cell */
+.user-identity-cell {
+  display: flex;
+  flex-direction: column;
+}
+
+.user-email-text {
+  font-weight: 600;
+  color: #0F172A;
+}
+
+.user-id-code {
+  font-size: 0.75rem;
+  color: #94A3B8;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+}
+
+/* Role Badges */
+.saas-role-badge {
+  display: inline-flex;
+  padding: 0.25rem 0.65rem;
+  border-radius: 9999px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  text-transform: capitalize;
+  width: fit-content;
+}
+
+.role-badge-admin {
+  background: #FEF2F2;
+  color: #991B1B;
+  border: 1px solid #FECACA;
+}
+
+.role-badge-clinician {
+  background: #E0E7FF;
+  color: #3730A3;
+  border: 1px solid #C7D2FE;
+}
+
+.role-badge-patient {
+  background: #F3E8FF;
+  color: #6B21A8;
+  border: 1px solid #E9D5FF;
+}
+
+.role-badge-researcher {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+}
+
+.role-badge-ml_engineer {
+  background: #E0F2FE;
+  color: #0369A1;
+  border: 1px solid #BAE6FD;
+}
+
+/* Account Status Badges */
+.saas-status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.2rem 0.55rem;
+  border-radius: 6px;
+  font-size: 0.75rem;
+  font-weight: 600;
+}
+
+.status-pill-active {
+  background: #ECFDF5;
+  color: #047857;
+  border: 1px solid #A7F3D0;
+}
+
+.status-pill-suspended {
+  background: #FEF2F2;
+  color: #B91C1C;
+  border: 1px solid #FECACA;
+}
+
+/* Action Controls in User Table */
+.admin-action-controls {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 0.45rem;
+}
+
+.role-reassign-select {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  background: #F8FAFC;
+  color: #334155;
+  outline: none;
+  cursor: pointer;
+}
+
+.role-reassign-select:focus {
+  border-color: #7044D4;
+  background: #FFFFFF;
+}
+
+.role-reassign-select:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-status-toggle {
+  padding: 0.35rem 0.65rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #475569;
+  cursor: pointer;
+  transition: all 0.15s ease;
+}
+
+.btn-status-toggle:hover:not(:disabled) {
+  border-color: #CBD5E1;
+  background: #F8FAFC;
+  color: #0F172A;
+}
+
+.btn-status-toggle:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* ==========================================================================
+   Telemetry & Analytics Grid (Tab 2)
+   ========================================================================== */
+
+.admin-analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.admin-telemetry-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 1px 3px rgba(112, 68, 212, 0.04);
+}
+
+.telemetry-card-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #0F172A;
+  margin: 0 0 1.25rem 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.telemetry-meta-badge {
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #64748B;
+  background: #F1F5F9;
+  padding: 0.2rem 0.5rem;
+  border-radius: 6px;
+}
+
+.telemetry-bar-row {
+  margin-bottom: 1rem;
+}
+
+.telemetry-bar-row:last-child {
+  margin-bottom: 0;
+}
+
+.telemetry-bar-meta {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.825rem;
+  margin-bottom: 0.35rem;
+}
+
+.telemetry-bar-track {
+  width: 100%;
+  height: 6px;
+  background: #F1F5F9;
+  border-radius: 9999px;
+  overflow: hidden;
+}
+
+.telemetry-bar-fill {
+  height: 100%;
+  border-radius: 9999px;
+  background: #7044D4;
+  transition: width 0.3s ease;
+}
+
+.telemetry-bar-fill.fill-danger {
+  background: #DC2626;
+}
+
+.telemetry-bar-fill.fill-amber {
+  background: #D97706;
+}
+
+.telemetry-bar-fill.fill-emerald {
+  background: #059669;
+}
+
+.governance-guidance-box {
+  background: #F8FAFC;
+  border: 1px solid #EDE8F5;
+  border-radius: 12px;
+  padding: 1.25rem;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: #334155;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+/* Mobile user card list (< 768px) */
+.admin-mobile-list {
+  display: none;
+  padding: 1rem;
+  gap: 1rem;
+  flex-direction: column;
+}
+
+.mobile-user-card {
+  background: #FFFFFF;
+  border: 1px solid #EDE8F5;
+  border-radius: 12px;
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.mobile-user-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mobile-user-details-row {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.825rem;
+  color: #64748B;
+}
+
+/* ==========================================================================
+   Responsive Breakpoints
+   ========================================================================== */
+
+@media (max-width: 1024px) {
+  .admin-kpi-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .admin-analytics-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .admin-page-wrapper {
+    padding: 1.25rem 1rem 4rem;
+    overflow-x: hidden;
+  }
+
+  .admin-content-container {
+    max-width: 100%;
+    overflow-x: hidden;
+  }
+
+  .admin-hero-header {
+    padding: 1.25rem 1.25rem;
+  }
+
+  .admin-hero-title {
+    font-size: 1.35rem;
+  }
+
+  .admin-kpi-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .admin-health-ribbon {
+    flex-direction: column;
+    align-items: flex-start;
+    max-width: 100%;
+    box-sizing: border-box;
+  }
+
+  .admin-tabs-bar {
+    width: 100%;
+    flex-direction: column;
+    box-sizing: border-box;
+    overflow-x: visible;
+  }
+
+  .admin-tab-button {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .admin-table-toolbar {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .admin-search-wrapper {
+    max-width: 100%;
+  }
+
+  .saas-table-responsive {
+    display: none;
+  }
+
+  .admin-mobile-list {
+    display: flex;
+  }
+
+  .admin-telemetry-card {
+    max-width: 100%;
+    box-sizing: border-box;
+    overflow: hidden;
+  }
+
+  .governance-guidance-box {
+    word-break: break-word;
+  }
+}

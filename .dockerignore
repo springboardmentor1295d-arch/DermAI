@@ -1,0 +1,44 @@
+# Exclude VCS, caches, virtual environments, and local secrets
+.git
+.gitignore
+.env
+backend/.env
+frontend/.env
+.venv
+__pycache__
+**/__pycache__
+*.pyc
+*.pyo
+.pytest_cache
+**/.pytest_cache
+.ipynb_checkpoints
+**/.ipynb_checkpoints
+.DS_Store
+
+# Exclude raw/processed datasets, notebooks, training scripts, and outputs
+data/
+notebooks/
+outputs/
+demo_samples/
+ml/tests/
+ml/scripts/
+ml/train.py
+ml/predict.py
+ml/README.md
+ml/requirements.txt
+ml/pytest.ini
+backend/tests/
+backend/storage/
+backend/*.db
+*.db
+*.sqlite
+*.sqlite3
+
+# Exclude frontend build artifacts and node_modules from root context
+frontend/
+
+# Exclude all training runs/checkpoints except the selected inference checkpoint
+runs/*
+!runs/m1_mobilenetv3_class_weighted
+runs/m1_mobilenetv3_class_weighted/*
+!runs/m1_mobilenetv3_class_weighted/best.pt

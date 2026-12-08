@@ -1,0 +1,65 @@
+{
+  "schema_version": "1.0.0",
+  "topic_id": "sun_protection",
+  "title": "Evidence-Based Sun Protection Guidance",
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "recommendations": [
+    {
+      "title": "Sunscreen Application",
+      "description": "Apply a broad-spectrum, water-resistant sunscreen with SPF 30 or higher to all skin not covered by clothing, and reapply approximately every 2 hours or after swimming or sweating.",
+      "source_ids": [
+        "AAD_SUN_PRACTICE"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "title": "Protective Clothing",
+      "description": "Wear sun-protective clothing such as lightweight long-sleeved shirts, pants, a wide-brimmed hat, and sunglasses with 100% UV protection.",
+      "source_ids": [
+        "AAD_SUN_PRACTICE",
+        "DN_MELANOMA",
+        "NIDIRECT_AK"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "title": "Seek Shade During Peak Hours",
+      "description": "Seek shade when ultraviolet rays are most intense, generally between 10:00 AM and 4:00 PM.",
+      "source_ids": [
+        "AAD_SUN_PRACTICE"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "title": "Avoid Indoor Tanning",
+      "description": "Avoid tanning beds, sun lamps, and tanning booths; ultraviolet radiation from tanning devices significantly increases the risk of melanoma and keratinocyte skin cancers.",
+      "source_ids": [
+        "NCI_MEL_PDQ",
+        "AAD_BCC_MAIN"
+      ],
+      "claim_type": "sourced_guidance"
+    },
+    {
+      "title": "Universal Protection",
+      "description": "Sun protection is important at every age and for all skin tones to reduce photoaging and skin cancer risk.",
+      "source_ids": [
+        "DN_NAEVUS_TOPIC",
+        "NCI_MEL_PDQ"
+      ],
+      "claim_type": "sourced_fact"
+    }
+  ],
+  "gaps": [
+    {
+      "type": "conflict",
+      "text": "DermNet notes SPF 50 on its melanoma page, while AAD and NHS recommend SPF 30 or higher. The KB uses 'SPF 30 or higher' as the baseline standard.",
+      "action": "Dermatologist to confirm uniform product guidance."
+    }
+  ],
+  "review_items": [
+    "Confirm whether specific reapplication intervals should be explicitly stated for high UV index conditions."
+  ]
+}

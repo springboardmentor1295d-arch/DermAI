@@ -1,0 +1,423 @@
+{
+  "schema_version": "1.0.0",
+  "disease_id": "melanoma",
+  "display_name": "Melanoma",
+  "dataset": {
+    "name": "PAD-UFES-20",
+    "label_code": "MEL",
+    "in_dataset": true,
+    "label_summary": "Melanoma; biopsy-proven in the PAD-UFES-20 dataset.",
+    "broad_category": false,
+    "refs": [
+      "PAD_MENDELEY",
+      "PAD_ISIC"
+    ]
+  },
+  "clinical_category": "Malignant Melanoma",
+  "triage_priority": "High Priority",
+  "synonyms": [
+    {
+      "term": "malignant melanoma",
+      "source_ids": [
+        "DN_MELANOMA"
+      ]
+    },
+    {
+      "term": "cutaneous melanoma",
+      "source_ids": [
+        "DN_MELANOMA"
+      ]
+    }
+  ],
+  "nature": "Skin cancer (malignant tumour of pigment-producing cells).",
+  "nature_refs": [
+    "NCI_MEL_PDQ",
+    "DN_MELANOMA"
+  ],
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Melanoma is a skin cancer that starts in melanocytes, the cells that give skin its colour.",
+        "source_ids": [
+          "NCI_MEL_PDQ",
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Melanoma can develop anywhere on the skin, not only on areas that get a lot of sun.",
+        "source_ids": [
+          "NCI_MEL_PDQ",
+          "DN_MELANOMA",
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Melanoma can start in an existing mole or on skin that previously looked normal. DermNet reports that about 75% of cutaneous melanomas arise from normal-looking skin.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "NCI notes that most melanomas do not start as common moles or dysplastic (atypical) moles.",
+        "source_ids": [
+          "NCI_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The most common cause of melanoma is overexposure to ultraviolet (UV) radiation, for example from the sun or from sunbeds.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Diagnosis involves a clinician examining the skin; DermNet states that examination of removed tissue under a microscope (histopathology) is required for a definitive diagnosis.",
+        "source_ids": [
+          "DN_MELANOMA",
+          "NCI_MEL_PDQ"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "NCI states that finding and treating melanoma early may help prevent death from melanoma.",
+        "source_ids": [
+          "NCI_PREV_PDQ"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "appearance": [
+      {
+        "text": "The AAD lists several ways melanoma can look: a changing mole; a new spot that resembles a mole, freckle or age spot but looks different from the others; a spot with a jagged border and more than one colour that is growing; a firm dome-shaped growth that may look like a sore and may bleed; a dark brown or black vertical line beneath a fingernail or toenail; a band of darker skin around a nail; or a slowly growing patch of thick skin that looks like a scar.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Melanomas are often a mix of colours, such as tan, brown, black, and sometimes white, red or blue; some are red or pink.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS",
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Melanomas that lack pigment are called amelanotic melanomas. DermNet describes childhood melanomas as more often flesh-coloured, pink or red, raised, bleeding or ulcerated, and often lacking the usual ABCD features.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "An early melanoma is normally flat; as it grows deeper it can become thickened, raised and palpable.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Melanomas are usually larger than about 6 mm (a pencil eraser) when diagnosed, but they can be smaller.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS",
+          "NHS_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Melanoma can be painless. When it causes symptoms it may itch, be painful or bleed; the NHS also lists swollen and sore or crusty moles as signs to look out for.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS",
+          "NHS_MEL_SYMPTOMS_WIDGET"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD notes that in people of African descent melanoma tends to develop on the palm, the bottom of the foot, or under or around a nail. DermNet adds that in skin of colour melanomas can be harder to recognise because surrounding skin may mask them.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS",
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD notes that melanoma can look different on a child's skin.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "risk_factors": [
+      {
+        "text": "UV exposure and a history of sunburn are risk factors. NCI specifically lists a history of many blistering sunburns, especially in childhood or adolescence.",
+        "source_ids": [
+          "NCI_MEL_PDQ",
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Tanning bed use is a melanoma risk factor that can be changed.",
+        "source_ids": [
+          "NCI_MEL_PDQ"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Having many moles, or several large moles, increases melanoma risk. DermNet also lists more than five atypical (unusual-looking) moles.",
+        "source_ids": [
+          "NCI_MEL_PDQ",
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "A personal history of melanoma or of basal or squamous cell skin cancer, and a strong family history of melanoma, are listed as risk factors.",
+        "source_ids": [
+          "DN_MELANOMA",
+          "NCI_PREV_PDQ"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "A fair complexion raises risk, but anyone can get melanoma, including people with dark skin.",
+        "source_ids": [
+          "NCI_MEL_PDQ",
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet also lists increasing age, Parkinson disease and a weakened immune system as risk factors.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Inherited (familial) melanoma is far less common than melanoma caused by acquired changes (DermNet: under 10%).",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Having a risk factor does not mean a person will get melanoma, and some people who get melanoma have few or no known risk factors.",
+        "source_ids": [
+          "ACS_MEL_RISK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "warning_signs": [
+      {
+        "text": "AAD warning signs: a mole or other spot that is changing in any way; a spot that looks different from the rest of the spots on the skin; a spot that itches, bleeds or is painful; a band of colour beneath or around a nail; a sore that does not heal or heals and returns.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The NHS states that a mole that changes size, shape or colour may be a melanoma. Other signs include moles that are swollen and sore, bleeding, itchy or crusty.",
+        "source_ids": [
+          "NHS_MEL_SYMPTOMS",
+          "NHS_MEL_SYMPTOMS_WIDGET"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "NCI notes that the first sign of melanoma is often a change in the shape, colour, size or feel of an existing mole, or a new coloured or otherwise unusual area on the skin.",
+        "source_ids": [
+          "NCI_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The NHS notes that normal moles are usually small and do not usually change over time, whereas melanomas tend to be bigger (often over 6 mm) and are often a mix of colours.",
+        "source_ids": [
+          "NHS_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "when_to_seek_evaluation": [
+      {
+        "text": "If a spot has any of the ABCDEs of melanoma, the AAD advises seeing a board-certified dermatologist for a skin exam.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The AAD advises making an appointment for any new spot, a spot that is different from others, or a spot that is changing, itching or bleeding.",
+        "source_ids": [
+          "AAD_ABCDES"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The NHS advises seeing a GP about a mole that has changed size, shape or colour, and about moles that are painful, itchy, inflamed, bleeding or crusty.",
+        "source_ids": [
+          "NHS_MEL_SYMPTOMS",
+          "NHS_MOLES"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "DermNet's clinician-facing guidance says a lesion that changes in size, shape, colour or elevation for more than one month should be reviewed by a dermatologist or biopsied.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The NHS notes that a referral to a specialist does not necessarily mean a person has cancer.",
+        "source_ids": [
+          "NHS_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ],
+    "general_precautions": [
+      {
+        "text": "The AAD describes a skin self-exam, done as often as a dermatologist recommends, as the best way to look for signs of melanoma on your own skin.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The AAD offers a body mole map for recording moles and spots so that changes can be noticed early.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "NHS Wales advises telling the clinician about any recent change in a mole, freckle or area of skin, and about any personal or family history of skin cancer.",
+        "source_ids": [
+          "NHSW_MEL"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "DermNet notes that clinicians may use total-body photography for people at higher risk, such as those with many moles or atypical moles, to monitor change over time.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "sun_protection": [
+      {
+        "text": "DermNet lists reducing UV exposure as the main preventive measure for melanoma: protective clothing, sunscreen, and avoiding tanning beds.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD advises broad-spectrum, water-resistant sunscreen with SPF 30 or higher on skin not covered by clothing, reapplied about every 2 hours.",
+        "source_ids": [
+          "AAD_SUN_PRACTICE"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "For full sun-protection guidance see common/sun_protection.json.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ],
+    "patient_education": [
+      {
+        "text": "Melanoma is more common in people with light skin, but people with skin of colour also get it. DermNet reports thicker melanomas at diagnosis and higher mortality rates in people with skin of colour.",
+        "source_ids": [
+          "DN_MELANOMA",
+          "NCI_MEL_PDQ"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Decisions about managing a diagnosed melanoma are made by clinicians based on factors such as stage, age and general health; this knowledge base does not provide treatment guidance.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet reports that a second melanoma occurs in 5-10% of people diagnosed with melanoma, which is why follow-up skin checks are part of care after a diagnosis.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "lookalikes_and_limits": [
+      {
+        "text": "Conditions that can resemble melanoma include benign moles, pigmented basal cell carcinoma, squamous cell carcinoma, pigmented actinic keratosis, seborrhoeic keratosis, dermatofibroma, pyogenic granuloma, post-inflammatory hyperpigmentation, keloid scars and cherry angiomas.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD shows melanomas that look like an odd-shaped mole, a sore, a cyst, a bruise on the sole of the foot, or a dark line under a nail.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The ABCDE rule does not capture every melanoma: DermNet notes nodular melanomas may need the additional EFG signs (elevated, firm, growing), and amelanotic melanomas lack pigment.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Cancer Research UK notes that melanoma on brown or black skin may not show any of the ABCD signs.",
+        "source_ids": [
+          "CRUK_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes some melanomas are extremely difficult to recognise clinically and that dermoscopy (magnified skin examination by a clinician) can help.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Because melanoma has many appearances, no image-based result of any kind can exclude it.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "type": "conflict",
+      "text": "DermNet recommends SPF 50 sunscreen for melanoma prevention on its melanoma page, whereas AAD and NHS recommend SPF 30 or higher. The KB uses 'SPF 30 or higher' as the baseline.",
+      "action": "Dermatologist to confirm the wording shown to users."
+    },
+    {
+      "type": "gap",
+      "text": "Survival statistics, staging details and treatment options were deliberately not included (outside the educational scope and the no-treatment-advice rule).",
+      "action": "None required unless the product scope changes."
+    }
+  ],
+  "review_items": [
+    "Confirm that the 'about 75% arise from normal-looking skin' figure (DermNet) is appropriate to show; the same DermNet page also cites a 2017 meta-analysis in which 29% were nevus-associated."
+  ]
+}

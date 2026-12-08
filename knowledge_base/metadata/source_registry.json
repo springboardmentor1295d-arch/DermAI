@@ -1,0 +1,443 @@
+{
+  "schema_version": "1.0.0",
+  "content_version": "2026-11-22",
+  "last_modified": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "total_sources": 48,
+  "verified_urls_count": 4,
+  "pending_urls_count": 44,
+  "sources": {
+    "AAD_ABCDES": {
+      "source_id": "AAD_ABCDES",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Abcdes",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_AK_SPOT": {
+      "source_id": "AAD_AK_SPOT",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Ak Spot",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_AK_SYMPTOMS": {
+      "source_id": "AAD_AK_SYMPTOMS",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Ak Symptoms",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_BCC_CAUSES": {
+      "source_id": "AAD_BCC_CAUSES",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Bcc Causes",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_BCC_MAIN": {
+      "source_id": "AAD_BCC_MAIN",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Bcc Main",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_BCC_OVERVIEW": {
+      "source_id": "AAD_BCC_OVERVIEW",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Bcc Overview",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_BCC_SYMPTOMS": {
+      "source_id": "AAD_BCC_SYMPTOMS",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Bcc Symptoms",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_MEL_SYMPTOMS": {
+      "source_id": "AAD_MEL_SYMPTOMS",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Mel Symptoms",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_SK_A_TO_Z": {
+      "source_id": "AAD_SK_A_TO_Z",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Sk A To Z",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_SK_DX": {
+      "source_id": "AAD_SK_DX",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Sk Dx",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_SK_SHORT": {
+      "source_id": "AAD_SK_SHORT",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Sk Short",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "AAD_SUN_PRACTICE": {
+      "source_id": "AAD_SUN_PRACTICE",
+      "organization": "American Academy of Dermatology (AAD)",
+      "title": "Aad Sun Practice",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "ACS_MEL_RISK": {
+      "source_id": "ACS_MEL_RISK",
+      "organization": "American Cancer Society (ACS)",
+      "title": "Acs Mel Risk",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "BSF_AK": {
+      "source_id": "BSF_AK",
+      "organization": "British Skin Foundation (BSF)",
+      "title": "Bsf Ak",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "CRUK_MEL_SYMPTOMS": {
+      "source_id": "CRUK_MEL_SYMPTOMS",
+      "organization": "Cancer Research UK (CRUK)",
+      "title": "Cruk Mel Symptoms",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_AK": {
+      "source_id": "DN_AK",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Ak",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_AK_OLD": {
+      "source_id": "DN_AK_OLD",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Ak Old",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_AK_PRO": {
+      "source_id": "DN_AK_PRO",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Ak Pro",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_AK_SOLAR": {
+      "source_id": "DN_AK_SOLAR",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Ak Solar",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_BCC_CME": {
+      "source_id": "DN_BCC_CME",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Bcc Cme",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_BCC_PRO": {
+      "source_id": "DN_BCC_PRO",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Bcc Pro",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_BCC_SOC": {
+      "source_id": "DN_BCC_SOC",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Bcc Soc",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_BCC_SOC_PRO": {
+      "source_id": "DN_BCC_SOC_PRO",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Bcc Soc Pro",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_MELANOMA": {
+      "source_id": "DN_MELANOMA",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Melanoma",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_MOLE": {
+      "source_id": "DN_MOLE",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Mole",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_NAEVUS_PRO": {
+      "source_id": "DN_NAEVUS_PRO",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Naevus Pro",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_NAEVUS_TOPIC": {
+      "source_id": "DN_NAEVUS_TOPIC",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Naevus Topic",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_SK": {
+      "source_id": "DN_SK",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Sk",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_SK_LEGACY": {
+      "source_id": "DN_SK_LEGACY",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Sk Legacy",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "DN_SK_PRO": {
+      "source_id": "DN_SK_PRO",
+      "organization": "DermNet New Zealand",
+      "title": "Dn Sk Pro",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "HARVARD_SK": {
+      "source_id": "HARVARD_SK",
+      "organization": "Harvard Health Publishing",
+      "title": "Harvard Sk",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "MAYO_SK_QA": {
+      "source_id": "MAYO_SK_QA",
+      "organization": "Mayo Clinic",
+      "title": "Mayo Sk Qa",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NCI_MEL_PDQ": {
+      "source_id": "NCI_MEL_PDQ",
+      "organization": "National Cancer Institute (NCI)",
+      "title": "Nci Mel Pdq",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NCI_MOLES": {
+      "source_id": "NCI_MOLES",
+      "organization": "National Cancer Institute (NCI)",
+      "title": "Nci Moles",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NCI_PREV_PDQ": {
+      "source_id": "NCI_PREV_PDQ",
+      "organization": "National Cancer Institute (NCI)",
+      "title": "Nci Prev Pdq",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NHSW_AK": {
+      "source_id": "NHSW_AK",
+      "organization": "NHS Wales",
+      "title": "Nhsw Ak",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NHSW_MEL": {
+      "source_id": "NHSW_MEL",
+      "organization": "NHS Wales",
+      "title": "Nhsw Mel",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NHS_AK": {
+      "source_id": "NHS_AK",
+      "organization": "National Health Service (NHS UK)",
+      "title": "Nhs Ak",
+      "exact_url": "https://www.nhs.uk/conditions/actinic-keratoses/",
+      "access_date": "2026-11-22",
+      "verification_status": "verified_in_project",
+      "notes": "URL was documented directly within project codebase."
+    },
+    "NHS_AK_WIDGET": {
+      "source_id": "NHS_AK_WIDGET",
+      "organization": "National Health Service (NHS UK)",
+      "title": "Nhs Ak Widget",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NHS_MEL_SYMPTOMS": {
+      "source_id": "NHS_MEL_SYMPTOMS",
+      "organization": "National Health Service (NHS UK)",
+      "title": "Nhs Mel Symptoms",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NHS_MEL_SYMPTOMS_WIDGET": {
+      "source_id": "NHS_MEL_SYMPTOMS_WIDGET",
+      "organization": "National Health Service (NHS UK)",
+      "title": "Nhs Mel Symptoms Widget",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NHS_MOLES": {
+      "source_id": "NHS_MOLES",
+      "organization": "National Health Service (NHS UK)",
+      "title": "Nhs Moles",
+      "exact_url": "https://www.nhs.uk/conditions/moles/",
+      "access_date": "2026-11-22",
+      "verification_status": "verified_in_project",
+      "notes": "URL was documented directly within project codebase."
+    },
+    "NHS_NONMEL_SYMPTOMS": {
+      "source_id": "NHS_NONMEL_SYMPTOMS",
+      "organization": "National Health Service (NHS UK)",
+      "title": "Nhs Nonmel Symptoms",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NHS_NONMEL_WIDGET": {
+      "source_id": "NHS_NONMEL_WIDGET",
+      "organization": "National Health Service (NHS UK)",
+      "title": "Nhs Nonmel Widget",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NIDIRECT_AK": {
+      "source_id": "NIDIRECT_AK",
+      "organization": "nidirect government services",
+      "title": "Nidirect Ak",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "NIDIRECT_MOLES": {
+      "source_id": "NIDIRECT_MOLES",
+      "organization": "nidirect government services",
+      "title": "Nidirect Moles",
+      "exact_url": null,
+      "access_date": null,
+      "verification_status": "pending_url_verification",
+      "notes": "Source identifier retained from legacy kb_diseases.py. Exact canonical URL and access date require clinical verification by medical team."
+    },
+    "PAD_ISIC": {
+      "source_id": "PAD_ISIC",
+      "organization": "PAD-UFES-20 Dataset / Mendeley / ISIC",
+      "title": "Pad Isic",
+      "exact_url": "https://www.isic-archive.com/",
+      "access_date": "2026-11-22",
+      "verification_status": "verified_in_project",
+      "notes": "URL was documented directly within project codebase."
+    },
+    "PAD_MENDELEY": {
+      "source_id": "PAD_MENDELEY",
+      "organization": "PAD-UFES-20 Dataset / Mendeley / ISIC",
+      "title": "Pad Mendeley",
+      "exact_url": "https://data.mendeley.com/datasets/7wfp6tzsng/1",
+      "access_date": "2026-11-22",
+      "verification_status": "verified_in_project",
+      "notes": "URL was documented directly within project codebase."
+    }
+  }
+}

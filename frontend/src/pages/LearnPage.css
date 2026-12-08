@@ -1,0 +1,1213 @@
+/* ==========================================================================
+   DermAI - Learn Page Professional Healthcare SaaS Styles
+   Fully Responsive for Desktop, Tablet, and Mobile Viewports (320px–1240px+)
+   ========================================================================== */
+
+.learn-page-root {
+  width: 100%;
+  max-width: 100%;
+  background: #FFFFFF;
+  color: #0F172A;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  line-height: 1.6;
+  overflow-x: hidden;
+  box-sizing: border-box;
+}
+
+.learn-main-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem 1.5rem 4rem;
+  box-sizing: border-box;
+}
+
+/* --------------------------------------------------------------------------
+   1. Hero Section: Learn About Your Skin
+   -------------------------------------------------------------------------- */
+.learn-hero-banner {
+  background: linear-gradient(135deg, #F8F5FF 0%, #F1EAFF 60%, #FAF8FE 100%);
+  border: 1.5px solid #EDE8F5;
+  border-radius: 28px;
+  padding: 3rem 3.5rem;
+  display: grid;
+  grid-template-columns: 1.15fr 0.95fr;
+  align-items: center;
+  gap: 2.5rem;
+  margin-bottom: 2.5rem;
+  box-shadow: 0 10px 30px rgba(91, 66, 243, 0.05);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.learn-hero-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  background: #EDE8FE;
+  color: #5B42F3;
+  padding: 0.35rem 0.9rem;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.85rem;
+}
+
+.learn-hero-heading {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4.5vw, 3rem);
+  font-weight: 850;
+  color: #1E1B4B;
+  letter-spacing: -0.035em;
+  line-height: 1.16;
+  word-break: break-word;
+}
+
+.learn-hero-subheading {
+  margin: 0;
+  font-size: clamp(0.95rem, 2vw, 1.05rem);
+  color: #64748B;
+  line-height: 1.6;
+  max-width: 480px;
+}
+
+.learn-hero-image-wrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  min-width: 0;
+}
+
+.learn-hero-img {
+  width: 100%;
+  max-width: 440px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow: 0 16px 36px rgba(91, 66, 243, 0.12);
+  object-fit: cover;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   2. Quick Navigation Bar (6 Table of Contents Cards)
+   -------------------------------------------------------------------------- */
+.learn-nav-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.learn-nav-card {
+  background: #FFFFFF;
+  border: 1.5px solid #EDE8F5;
+  border-radius: 16px;
+  padding: 1.15rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  text-decoration: none;
+  color: #1E293B;
+  font-weight: 700;
+  font-size: 0.85rem;
+  text-align: center;
+  transition: all 0.22s cubic-bezier(0.16, 1, 0.3, 1);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+  position: relative;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.learn-nav-card:hover {
+  border-color: #5B42F3;
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(91, 66, 243, 0.12);
+  color: #5B42F3;
+}
+
+.learn-nav-card.active {
+  border-color: #5B42F3;
+  background: #FAF8FE;
+  box-shadow: 0 4px 16px rgba(91, 66, 243, 0.12);
+}
+
+.learn-nav-card-icon {
+  width: 32px;
+  height: 32px;
+  border-radius: 8px;
+  background: #F3E8FF;
+  color: #5B42F3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: background 0.2s;
+  flex-shrink: 0;
+}
+
+.learn-nav-card:hover .learn-nav-card-icon {
+  background: #5B42F3;
+  color: #FFFFFF;
+}
+
+.learn-nav-card-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+/* --------------------------------------------------------------------------
+   3. Six Numbered Section Cards (01 to 06)
+   -------------------------------------------------------------------------- */
+.learn-guide-card {
+  background: #FFFFFF;
+  border: 1.5px solid #EDE8F5;
+  border-radius: 24px;
+  padding: 2.25rem 2.5rem;
+  margin-bottom: 2rem;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 2.5rem;
+  align-items: center;
+  box-shadow: 0 4px 20px rgba(15, 23, 42, 0.03);
+  scroll-margin-top: 85px;
+  transition: border-color 0.2s ease;
+  width: 100%;
+  box-sizing: border-box;
+  overflow: hidden;
+}
+
+.learn-guide-card:hover {
+  border-color: #DCCBFA;
+}
+
+/* Card in full-width active quiz mode */
+.learn-guide-card.quiz-active-mode {
+  display: block;
+  padding: 2.25rem 2.5rem;
+}
+
+.guide-left-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.guide-header-row {
+  display: flex;
+  align-items: center;
+  gap: 0.85rem;
+  margin-bottom: 0.75rem;
+  flex-wrap: wrap;
+}
+
+.guide-num-badge {
+  width: 34px;
+  height: 34px;
+  background: #5B42F3;
+  color: #FFFFFF;
+  font-weight: 800;
+  font-size: 0.9rem;
+  border-radius: 9px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  box-shadow: 0 4px 10px rgba(91, 66, 243, 0.3);
+}
+
+.guide-title {
+  margin: 0;
+  font-size: clamp(1.3rem, 3.5vw, 1.6rem);
+  font-weight: 800;
+  color: #0F172A;
+  letter-spacing: -0.02em;
+  word-break: break-word;
+}
+
+.guide-desc {
+  margin: 0 0 1.25rem;
+  font-size: clamp(0.88rem, 2vw, 0.95rem);
+  color: #64748B;
+  line-height: 1.6;
+}
+
+.guide-items-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.65rem 1.25rem;
+  margin-bottom: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.guide-item-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.88rem;
+  color: #334155;
+  font-weight: 550;
+  min-width: 0;
+}
+
+.guide-item-row strong {
+  color: #0F172A;
+}
+
+.guide-item-bullet {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #5B42F3;
+  flex-shrink: 0;
+}
+
+.guide-item-check {
+  width: 18px;
+  height: 18px;
+  border-radius: 50%;
+  background: #F3E8FF;
+  color: #5B42F3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 800;
+  flex-shrink: 0;
+}
+
+.guide-item-letter {
+  width: 24px;
+  height: 24px;
+  border-radius: 6px;
+  background: #F3E8FF;
+  color: #5B42F3;
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.btn-guide-action {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #5B42F3;
+  color: #FFFFFF;
+  padding: 0.65rem 1.45rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 0.92rem;
+  border: none;
+  cursor: pointer;
+  transition: all 0.22s ease;
+  text-decoration: none;
+  box-shadow: 0 4px 14px rgba(91, 66, 243, 0.25);
+  margin-top: 0.5rem;
+}
+
+.btn-guide-action:hover {
+  background: #4C1D95;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 18px rgba(91, 66, 243, 0.35);
+}
+
+.guide-right-col {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-width: 0;
+  box-sizing: border-box;
+}
+
+.guide-graphic-preview {
+  width: 100%;
+  max-width: 100%;
+  height: auto;
+  border-radius: 18px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, 0.05);
+  object-fit: cover;
+  display: block;
+}
+
+/* --------------------------------------------------------------------------
+   4. In-Card Clinical Information Callout Boxes (Cards 1 & 2)
+   -------------------------------------------------------------------------- */
+.card-inline-info-box {
+  background: #FAF8FE;
+  border: 1px solid #EDE8F5;
+  border-radius: 14px;
+  padding: 1rem 1.15rem;
+  margin-top: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.info-badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-bottom: 0.55rem;
+}
+
+.info-pill-badge {
+  font-size: 0.72rem;
+  font-weight: 750;
+  padding: 0.2rem 0.55rem;
+  border-radius: 9999px;
+  letter-spacing: 0.02em;
+}
+
+.info-pill-badge.malignant {
+  background: #FEE2E2;
+  color: #991B1B;
+  border: 1px solid #FECACA;
+}
+
+.info-pill-badge.premalignant {
+  background: #FEF3C7;
+  color: #92400E;
+  border: 1px solid #FDE68A;
+}
+
+.info-pill-badge.benign {
+  background: #DCFCE7;
+  color: #166534;
+  border: 1px solid #BBF7D0;
+}
+
+.info-box-text {
+  margin: 0;
+  font-size: 0.84rem;
+  color: #475569;
+  line-height: 1.55;
+}
+
+/* ABCDE Direct In-Card List */
+.abcde-inline-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  margin: 1rem 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.abcde-inline-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.75rem;
+  font-size: 0.88rem;
+  color: #334155;
+  line-height: 1.5;
+  min-width: 0;
+}
+
+.abcde-inline-item strong {
+  color: #0F172A;
+}
+
+.abcde-inline-item .guide-item-letter {
+  margin-top: 1px;
+}
+
+/* --------------------------------------------------------------------------
+   5. Interactive Health Quiz Section (Section 05)
+   -------------------------------------------------------------------------- */
+.quiz-full-width-container {
+  width: 100%;
+  box-sizing: border-box;
+  animation: fadeIn 0.25s ease;
+}
+
+.quiz-embedded-top-bar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 1.25rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid #EDE8F5;
+  width: 100%;
+  box-sizing: border-box;
+  gap: 0.5rem;
+}
+
+.quiz-close-btn {
+  background: #F1ECFE;
+  color: #5B42F3;
+  border: 1px solid #E9D5FF;
+  border-radius: 9999px;
+  font-size: 0.78rem;
+  font-weight: 750;
+  padding: 0.35rem 0.85rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  white-space: nowrap;
+}
+
+.quiz-close-btn:hover {
+  background: #5B42F3;
+  color: #FFFFFF;
+}
+
+/* Embedded Quiz Card Reset - Removes double borders & double paddings */
+.quiz-card-wrapper.embedded {
+  background: transparent !important;
+  border: none !important;
+  box-shadow: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+  width: 100% !important;
+  max-width: 100% !important;
+  border-radius: 0 !important;
+  box-sizing: border-box !important;
+}
+
+.quiz-card-wrapper.embedded .quiz-active-card,
+.quiz-card-wrapper.embedded .quiz-results-card {
+  max-width: 100% !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+}
+
+/* Quiz progress track */
+.quiz-progress-track {
+  margin-bottom: 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.quiz-progress-label {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  font-size: 0.85rem;
+  color: #64748B;
+  margin-bottom: 0.5rem;
+  width: 100%;
+}
+
+.quiz-topic-tag {
+  background: #F3EDFF;
+  color: #5B42F3;
+  padding: 0.15rem 0.55rem;
+  border-radius: 9999px;
+  font-size: 0.74rem;
+  font-weight: 750;
+  white-space: nowrap;
+}
+
+.quiz-percent-val {
+  font-weight: 750;
+  color: #5B42F3;
+  font-size: 0.82rem;
+  white-space: nowrap;
+}
+
+.quiz-progress-bar-bg {
+  height: 8px;
+  background: #F1ECF8;
+  border-radius: 9999px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.quiz-progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #5B42F3 0%, #10B981 100%);
+  border-radius: 9999px;
+  transition: width 0.3s ease;
+}
+
+.quiz-question-box {
+  margin-bottom: 1.25rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.quiz-question-text {
+  font-size: clamp(1.05rem, 3.6vw, 1.28rem) !important;
+  font-weight: 750;
+  color: #0F172A;
+  line-height: 1.42;
+  margin: 0;
+  word-break: break-word;
+}
+
+.quiz-options-grid {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.quiz-option-btn {
+  display: flex !important;
+  align-items: flex-start !important;
+  gap: 0.75rem !important;
+  padding: 0.85rem 1rem !important;
+  border-radius: 14px !important;
+  border: 1.5px solid #EDE8F5 !important;
+  background: #FFFFFF !important;
+  text-align: left !important;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  min-width: 0 !important;
+}
+
+.quiz-option-btn:hover:not(:disabled) {
+  border-color: #5B42F3 !important;
+  background: #FAF7FE !important;
+  transform: translateX(2px);
+}
+
+.quiz-option-btn.correct {
+  background: #E6FBF2 !important;
+  border-color: #10B981 !important;
+  color: #065F46 !important;
+}
+
+.quiz-option-btn.incorrect {
+  background: #FEF2F2 !important;
+  border-color: #EF4444 !important;
+  color: #991B1B !important;
+}
+
+.quiz-option-btn.disabled:not(.correct):not(.incorrect) {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.option-marker {
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 50% !important;
+  background: #F3EDFF !important;
+  color: #5B42F3 !important;
+  font-weight: 800 !important;
+  font-size: 0.82rem !important;
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+  flex-shrink: 0 !important;
+  margin-top: 1px !important;
+}
+
+.quiz-option-btn.correct .option-marker {
+  background: #10B981 !important;
+  color: #FFFFFF !important;
+}
+
+.quiz-option-btn.incorrect .option-marker {
+  background: #EF4444 !important;
+  color: #FFFFFF !important;
+}
+
+.option-content {
+  flex: 1 !important;
+  min-width: 0 !important;
+  display: flex !important;
+  flex-direction: column !important;
+  align-items: flex-start !important;
+  gap: 0.25rem !important;
+}
+
+.option-text {
+  font-size: clamp(0.85rem, 2.6vw, 0.94rem) !important;
+  line-height: 1.45 !important;
+  font-weight: 550 !important;
+  color: #1E293B !important;
+  word-break: break-word !important;
+}
+
+.option-indicator {
+  font-size: 0.74rem !important;
+  font-weight: 750 !important;
+  padding: 0.15rem 0.5rem !important;
+  border-radius: 4px !important;
+  display: inline-block !important;
+  white-space: nowrap !important;
+}
+
+.quiz-option-btn.correct .option-indicator {
+  background: #D1FAE5;
+  color: #065F46;
+}
+
+.quiz-option-btn.incorrect .option-indicator {
+  background: #FEE2E2;
+  color: #991B1B;
+}
+
+/* Quiz Feedback Box */
+.quiz-feedback-box {
+  margin-top: 1.25rem !important;
+  border-radius: 14px !important;
+  padding: 1.15rem !important;
+  width: 100% !important;
+  box-sizing: border-box !important;
+  animation: fadeIn 0.25s ease;
+}
+
+.quiz-feedback-box.positive {
+  background: #E6FBF2;
+  border-left: 4px solid #10B981;
+}
+
+.quiz-feedback-box.informative {
+  background: #F3EDFF;
+  border-left: 4px solid #5B42F3;
+}
+
+.feedback-head {
+  font-size: 0.9rem;
+  font-weight: 800;
+  margin-bottom: 0.35rem;
+  color: #0F172A;
+}
+
+.feedback-text {
+  margin: 0 0 1rem;
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: #374151;
+}
+
+.feedback-action-row {
+  display: flex !important;
+  justify-content: flex-end !important;
+  width: 100% !important;
+}
+
+.feedback-action-row button,
+.quiz-results-actions button {
+  font-family: inherit !important;
+  font-weight: 700 !important;
+  border-radius: 9999px !important;
+  padding: 0.65rem 1.35rem !important;
+  font-size: 0.9rem !important;
+  cursor: pointer !important;
+  transition: all 0.2s ease !important;
+}
+
+.feedback-action-row .btn-primary,
+.quiz-results-actions .btn-primary {
+  background: #5B42F3 !important;
+  color: #FFFFFF !important;
+  border: none !important;
+  box-shadow: 0 4px 14px rgba(91, 66, 243, 0.25) !important;
+}
+
+.feedback-action-row .btn-primary:hover,
+.quiz-results-actions .btn-primary:hover {
+  background: #4C1D95 !important;
+  transform: translateY(-2px) !important;
+}
+
+.quiz-results-actions .btn-secondary {
+  background: #FFFFFF !important;
+  color: #5B42F3 !important;
+  border: 1.5px solid #E9D5FF !important;
+}
+
+.quiz-results-actions .btn-secondary:hover {
+  background: #F3EDFF !important;
+  border-color: #5B42F3 !important;
+}
+
+.quiz-results-actions .btn-ghost {
+  background: transparent !important;
+  color: #64748B !important;
+  border: 1px solid #EDE8F5 !important;
+}
+
+/* Quiz Results Card */
+.quiz-results-card {
+  width: 100%;
+  box-sizing: border-box;
+  text-align: center;
+}
+
+.quiz-results-header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.75rem;
+  margin-bottom: 1.75rem;
+  text-align: left;
+  flex-wrap: wrap;
+}
+
+.quiz-score-circle {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #5B42F3 0%, #7C3AED 100%);
+  color: #FFFFFF;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 24px rgba(91, 66, 243, 0.3);
+  flex-shrink: 0;
+}
+
+.score-number {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1;
+}
+
+.score-total {
+  font-size: 0.88rem;
+  opacity: 0.85;
+  font-weight: 600;
+}
+
+.quiz-eval-badge {
+  background: #E6FBF2;
+  color: #065F46;
+  font-weight: 750;
+  font-size: 0.78rem;
+  padding: 0.2rem 0.65rem;
+  border-radius: 9999px;
+  margin-bottom: 0.4rem;
+  display: inline-block;
+}
+
+.results-title {
+  margin: 0 0 0.35rem;
+  font-size: 1.35rem;
+  font-weight: 800;
+  color: #0F172A;
+}
+
+.results-desc {
+  margin: 0 0 0.5rem;
+  font-size: 0.88rem;
+  color: #64748B;
+  line-height: 1.5;
+}
+
+.results-accuracy {
+  font-size: 0.85rem;
+  color: #5B42F3;
+  font-weight: 600;
+}
+
+.learning-progress-section {
+  background: #FAF8FE;
+  border: 1px solid #EDE8F5;
+  border-radius: 14px;
+  padding: 1.15rem 1.35rem;
+  margin-bottom: 1.75rem;
+  text-align: left;
+  box-sizing: border-box;
+}
+
+.progress-meter-label {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: #0F172A;
+  margin-bottom: 0.4rem;
+}
+
+.progress-meter-track {
+  height: 8px;
+  background: #EDE8F5;
+  border-radius: 9999px;
+  overflow: hidden;
+  width: 100%;
+}
+
+.quiz-results-actions {
+  display: flex;
+  gap: 0.75rem;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin-bottom: 1.5rem;
+}
+
+.quiz-review-container {
+  text-align: left;
+  border-top: 1px solid #EDE8F5;
+  padding-top: 1.5rem;
+  margin-top: 1.5rem;
+}
+
+.review-title {
+  margin: 0 0 1rem;
+  font-size: 1.05rem;
+  font-weight: 750;
+  color: #0F172A;
+}
+
+.review-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.review-item {
+  border-radius: 12px;
+  padding: 0.9rem 1.1rem;
+  border: 1px solid #EDE8F5;
+  background: #FFFFFF;
+}
+
+.review-item.pass {
+  border-left: 4px solid #10B981;
+}
+
+.review-item.fail {
+  border-left: 4px solid #EF4444;
+}
+
+.review-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+
+.review-num {
+  font-size: 0.82rem;
+  font-weight: 750;
+  color: #5B42F3;
+}
+
+.review-status-tag {
+  font-size: 0.72rem;
+  font-weight: 750;
+  padding: 0.15rem 0.5rem;
+  border-radius: 4px;
+}
+
+.review-status-tag.correct {
+  background: #E6FBF2;
+  color: #065F46;
+}
+
+.review-status-tag.incorrect {
+  background: #FEF2F2;
+  color: #991B1B;
+}
+
+.review-question-text {
+  margin: 0 0 0.5rem;
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: #0F172A;
+}
+
+.review-answer-row,
+.review-rationale {
+  font-size: 0.82rem;
+  color: #475569;
+  line-height: 1.45;
+  margin-bottom: 0.25rem;
+}
+
+/* --------------------------------------------------------------------------
+   6. CTA Banner
+   -------------------------------------------------------------------------- */
+.learn-cta-banner-card {
+  background: linear-gradient(135deg, #FAF7FF 0%, #F1EAFF 100%);
+  border: 1.5px solid #E9D5FF;
+  border-radius: 22px;
+  padding: 2.25rem 3rem;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 3.5rem;
+  box-shadow: 0 8px 24px rgba(91, 66, 243, 0.05);
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.learn-cta-left {
+  display: flex;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.learn-cta-logo-flower {
+  width: 52px;
+  height: 52px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.learn-cta-title {
+  margin: 0 0 0.35rem;
+  font-size: clamp(1.15rem, 3vw, 1.35rem);
+  font-weight: 800;
+  color: #1E1B4B;
+  word-break: break-word;
+}
+
+.learn-cta-sub {
+  margin: 0;
+  font-size: 0.92rem;
+  color: #64748B;
+}
+
+.btn-cta-scan {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  background: #5B42F3;
+  color: #FFFFFF;
+  padding: 0.75rem 1.65rem;
+  border-radius: 9999px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 4px 14px rgba(91, 66, 243, 0.3);
+  transition: all 0.22s ease;
+  flex-shrink: 0;
+}
+
+.btn-cta-scan:hover {
+  background: #4C1D95;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(91, 66, 243, 0.4);
+}
+
+/* --------------------------------------------------------------------------
+   7. Responsive Media Queries for All Breakpoints
+   -------------------------------------------------------------------------- */
+
+/* Tablet (Landscape & Portrait, max-width: 1024px) */
+@media (max-width: 1024px) {
+  .learn-hero-banner {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 2.5rem 2rem;
+    gap: 2rem;
+  }
+  .learn-hero-subheading {
+    margin: 0 auto;
+  }
+  .learn-hero-image-wrap {
+    margin-top: 0.5rem;
+  }
+  .learn-nav-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .learn-guide-card {
+    grid-template-columns: 1fr;
+    gap: 2rem;
+    padding: 2rem;
+  }
+  .guide-left-col {
+    align-items: flex-start;
+  }
+}
+
+/* Tablet Portrait & Mobile Large (max-width: 768px) */
+@media (max-width: 768px) {
+  .learn-main-container {
+    padding: 1.25rem 1rem 3rem;
+  }
+  .learn-hero-banner {
+    padding: 2rem 1.5rem;
+    border-radius: 22px;
+  }
+  .learn-guide-card {
+    padding: 1.65rem 1.35rem;
+    border-radius: 20px;
+    gap: 1.75rem;
+  }
+  .learn-guide-card.quiz-active-mode {
+    padding: 1.65rem 1.35rem;
+  }
+  .learn-nav-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 0.75rem;
+  }
+  .learn-cta-banner-card {
+    flex-direction: column;
+    text-align: center;
+    gap: 1.5rem;
+    padding: 1.75rem 1.25rem;
+    border-radius: 20px;
+  }
+  .learn-cta-left {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  .btn-cta-scan {
+    width: 100%;
+    max-width: 280px;
+    justify-content: center;
+  }
+  .guide-items-grid {
+    grid-template-columns: 1fr;
+    gap: 0.55rem;
+  }
+}
+
+/* Standard Mobile (max-width: 640px) */
+@media (max-width: 640px) {
+  .feedback-action-row button {
+    width: 100% !important;
+    text-align: center !important;
+    justify-content: center !important;
+  }
+  .quiz-results-header {
+    flex-direction: column !important;
+    text-align: center !important;
+    gap: 1rem !important;
+  }
+  .quiz-results-actions {
+    flex-direction: column !important;
+    width: 100% !important;
+    gap: 0.65rem !important;
+  }
+  .quiz-results-actions button {
+    width: 100% !important;
+    text-align: center !important;
+  }
+  .quiz-progress-label {
+    font-size: 0.8rem;
+  }
+}
+
+/* Compact Mobile (max-width: 480px - iPhone 12/13/14, Pixel, Galaxy) */
+@media (max-width: 480px) {
+  .learn-main-container {
+    padding: 1rem 0.75rem 2.5rem;
+  }
+  .learn-hero-banner {
+    padding: 1.5rem 1rem;
+    border-radius: 18px;
+    gap: 1.25rem;
+  }
+  .learn-guide-card {
+    padding: 1.25rem 0.95rem;
+    border-radius: 18px;
+    gap: 1.35rem;
+    margin-bottom: 1.5rem;
+  }
+  .learn-guide-card.quiz-active-mode {
+    padding: 1.25rem 0.95rem;
+  }
+  .learn-nav-grid {
+    gap: 0.5rem;
+    margin-bottom: 1.75rem;
+  }
+  .learn-nav-card {
+    padding: 0.85rem 0.5rem;
+    border-radius: 14px;
+    gap: 0.45rem;
+  }
+  .learn-nav-card-title {
+    font-size: 0.78rem;
+  }
+  .learn-nav-card-icon {
+    width: 28px;
+    height: 28px;
+  }
+  .card-inline-info-box {
+    padding: 0.85rem 0.95rem;
+    border-radius: 12px;
+  }
+  .abcde-inline-item {
+    font-size: 0.84rem;
+    gap: 0.6rem;
+  }
+  .guide-item-row {
+    font-size: 0.84rem;
+  }
+  .btn-guide-action {
+    width: 100%;
+    justify-content: center;
+    padding: 0.7rem 1.25rem;
+  }
+  .quiz-option-btn {
+    padding: 0.75rem 0.85rem !important;
+    border-radius: 12px !important;
+    gap: 0.65rem !important;
+  }
+  .option-marker {
+    width: 26px !important;
+    height: 26px !important;
+    font-size: 0.78rem !important;
+  }
+  .option-text {
+    font-size: 0.86rem !important;
+  }
+}
+
+/* Extra Small Phones (max-width: 375px - iPhone SE, small Androids 320px–360px) */
+@media (max-width: 375px) {
+  .learn-main-container {
+    padding: 0.75rem 0.5rem 2rem;
+  }
+  .learn-hero-banner {
+    padding: 1.25rem 0.85rem;
+    border-radius: 16px;
+  }
+  .learn-guide-card {
+    padding: 1.15rem 0.75rem;
+    border-radius: 16px;
+    gap: 1.15rem;
+  }
+  .learn-guide-card.quiz-active-mode {
+    padding: 1.15rem 0.75rem;
+  }
+  .learn-nav-card {
+    padding: 0.75rem 0.35rem;
+  }
+  .learn-nav-card-title {
+    font-size: 0.74rem;
+  }
+  .guide-num-badge {
+    width: 28px;
+    height: 28px;
+    font-size: 0.82rem;
+    border-radius: 7px;
+  }
+  .info-badge-row {
+    gap: 0.35rem;
+  }
+  .info-pill-badge {
+    font-size: 0.68rem;
+    padding: 0.15rem 0.45rem;
+  }
+  .quiz-embedded-top-bar {
+    margin-bottom: 0.85rem;
+    padding-bottom: 0.5rem;
+  }
+  .quiz-option-btn {
+    padding: 0.65rem 0.75rem !important;
+    border-radius: 10px !important;
+  }
+}

@@ -1,0 +1,10 @@
+.git
+.env
+.env.*
+!.env.example
+node_modules
+dist
+tests
+src/**/*.test.js
+src/**/*.test.jsx
+.DS_Store

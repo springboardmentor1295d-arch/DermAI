@@ -1,0 +1,36 @@
+{
+  "run_name": "m2_efficientnet_b0",
+  "model_name": "efficientnet_b0",
+  "monitor": "val_macro_f1",
+  "best_epoch": 4,
+  "best_score": 0.5634232673828475,
+  "best_metrics": {
+    "loss": 1.0866714941098672,
+    "acc": 0.5883777239709443,
+    "macro_f1": 0.5634232673828475,
+    "balanced_acc": 0.5946404639058779
+  },
+  "last_epoch": 8,
+  "last_metrics": {
+    "loss": 1.0462071338519634,
+    "acc": 0.6077481840193705,
+    "macro_f1": 0.5445433294984646,
+    "balanced_acc": 0.5808120790607719
+  },
+  "epochs_run": 8,
+  "stage_epochs": {
+    "head": 8
+  },
+  "stop_reasons": {
+    "head": "early stopping after 4 epochs without improvement"
+  },
+  "total_seconds": 532.2670493125916,
+  "seconds_per_epoch": 66.53338116407394,
+  "device": "cpu",
+  "torch_version": "2.14.1+cpu",
+  "python_version": "3.13.5",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "params_total": 4015234,
+  "params_trainable_stage1": 7686,
+  "checkpoint_mb": 16.3
+}

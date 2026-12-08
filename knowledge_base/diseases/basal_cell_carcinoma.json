@@ -1,0 +1,313 @@
+{
+  "schema_version": "1.0.0",
+  "disease_id": "basal_cell_carcinoma",
+  "display_name": "Basal Cell Carcinoma (BCC)",
+  "dataset": {
+    "name": "PAD-UFES-20",
+    "label_code": "BCC",
+    "in_dataset": true,
+    "label_summary": "Basal cell carcinoma; biopsy-proven in the PAD-UFES-20 dataset.",
+    "broad_category": false,
+    "refs": [
+      "PAD_MENDELEY",
+      "PAD_ISIC"
+    ]
+  },
+  "clinical_category": "Keratinocyte Carcinoma (Malignant)",
+  "triage_priority": "High Priority",
+  "synonyms": [
+    {
+      "term": "rodent ulcer",
+      "source_ids": [
+        "DN_BCC_PRO"
+      ]
+    },
+    {
+      "term": "basalioma",
+      "source_ids": [
+        "DN_BCC_PRO"
+      ]
+    }
+  ],
+  "nature": "Skin cancer (keratinocyte / non-melanoma skin cancer).",
+  "nature_refs": [
+    "DN_BCC_PRO",
+    "AAD_BCC_CAUSES"
+  ],
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Basal cell carcinoma (BCC) is a type of skin cancer that tends to grow slowly and rarely spreads, but it can grow deep, so the AAD stresses treating it early.",
+        "source_ids": [
+          "AAD_BCC_CAUSES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet describes BCC as a common, locally invasive non-melanoma (keratinocyte) skin cancer and the most common form of skin cancer; people with BCC often develop more than one over time.",
+        "source_ids": [
+          "DN_BCC_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet reports that BCC accounts for 65-75% of skin cancers.",
+        "source_ids": [
+          "DN_BCC_SOC"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD states that removing a sample of the spot (a biopsy) is the only way to know whether a spot is skin cancer; DermNet notes BCC is usually suspected from its appearance and confirmed by biopsy.",
+        "source_ids": [
+          "AAD_BCC_OVERVIEW",
+          "DN_BCC_SOC_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "appearance": [
+      {
+        "text": "The AAD lists several appearances: a firm, round, raised growth; a circle-shaped area that dips in the centre; a scaly spot or patch; a sore that does not heal (or heals and returns). It also lists a shiny bump or cluster of shiny bumps and a new mark that looks like a scar.",
+        "source_ids": [
+          "AAD_BCC_SYMPTOMS",
+          "AAD_BCC_MAIN"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "As a BCC grows it may bleed, crust over and break open several times; rubbing from clothing, jewellery or injury can cause bleeding.",
+        "source_ids": [
+          "AAD_BCC_MAIN"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet describes a slowly growing plaque or nodule that may be skin-coloured, pink or pigmented. Nodular BCC is typically a shiny or pearly nodule; superficial BCC is a slightly scaly irregular plaque with a thin, translucent rolled border; morphoeic BCC is a waxy, scar-like plaque.",
+        "source_ids": [
+          "DN_BCC_PRO",
+          "DN_BCC_CME"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Colour: the AAD notes BCC tends to be one colour but varies between lesions; red or pink is typical on lighter skin tones, while brown, black, bluish or gray is typical on darker skin tones; skin-coloured, yellowish or white lesions also occur.",
+        "source_ids": [
+          "AAD_BCC_SYMPTOMS",
+          "AAD_BCC_CAUSES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Location: most BCCs develop on the head and neck (including ears, nose, eyelids and scalp) but they can develop anywhere, including areas that get little or no sun, although that is rare.",
+        "source_ids": [
+          "AAD_BCC_CAUSES",
+          "AAD_BCC_SYMPTOMS",
+          "AAD_BCC_MAIN"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Some people feel sensations in the affected area, such as pain, itching, numbness, a pins-and-needles feeling or extreme sensitivity; for many people the only sign is a slow-growing bump, sore-like growth or rough area.",
+        "source_ids": [
+          "AAD_BCC_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "risk_factors": [
+      {
+        "text": "DermNet describes a strong association between BCC and habitual sun exposure and a history of intermittent sunburn.",
+        "source_ids": [
+          "DN_BCC_CME"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD notes that BCC can appear on skin that was exposed during indoor tanning sessions.",
+        "source_ids": [
+          "AAD_BCC_MAIN"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet also lists ionising radiation (such as X-rays), exposure to arsenic, immune suppression from disease or medicines, and use of some other medicines such as hydrochlorothiazide as risk factors.",
+        "source_ids": [
+          "DN_BCC_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Most BCC diagnoses occur after age 50, peaking at around 70-80 years, regardless of skin colour; BCC is particularly prevalent in elderly males but also affects females and younger adults.",
+        "source_ids": [
+          "DN_BCC_SOC_PRO",
+          "DN_BCC_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes sunlight is generally a lesser risk factor in skin of colour, though susceptibility varies between individuals.",
+        "source_ids": [
+          "DN_BCC_SOC_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "warning_signs": [
+      {
+        "text": "The NHS lists a growth or area of skin that hurts, itches, bleeds, crusts or scabs for more than 4 weeks as a reason to see a GP.",
+        "source_ids": [
+          "NHS_NONMEL_WIDGET"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The NHS also lists a skin growth that is getting bigger or has changed colour or texture.",
+        "source_ids": [
+          "NHS_NONMEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD lists a sore that does not heal, or heals and returns in the same place, and a scaly patch or raised growth that persists.",
+        "source_ids": [
+          "AAD_BCC_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "when_to_seek_evaluation": [
+      {
+        "text": "The AAD advises that anyone concerned about a spot or growth on the skin make an appointment with a board-certified dermatologist, and states you cannot rule out skin cancer by looking at pictures.",
+        "source_ids": [
+          "AAD_BCC_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The NHS advises seeing a GP about a growth or area that hurts, itches, bleeds, crusts or scabs for more than 4 weeks, or a growth that is getting bigger or changing colour or texture.",
+        "source_ids": [
+          "NHS_NONMEL_WIDGET",
+          "NHS_NONMEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The NHS notes that an urgent referral does not definitely mean cancer.",
+        "source_ids": [
+          "NHS_NONMEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ],
+    "general_precautions": [
+      {
+        "text": "DermNet notes people with BCC often develop further tumours over time, which is a reason that regular skin checks matter after a diagnosis.",
+        "source_ids": [
+          "DN_BCC_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD recommends bringing information to a dermatology visit: a list of medications (including blood thinners), vitamins and supplements, any previous skin cancer details, and allergies or medical conditions. See common/doctor_checklist.json.",
+        "source_ids": [
+          "AAD_BCC_OVERVIEW"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ],
+    "sun_protection": [
+      {
+        "text": "DermNet describes habitual sun exposure and sunburn as strongly associated with BCC, which is why sun protection is part of general guidance.",
+        "source_ids": [
+          "DN_BCC_CME"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD advises broad-spectrum, water-resistant sunscreen with SPF 30 or higher on skin not covered by clothing, reapplied about every 2 hours.",
+        "source_ids": [
+          "AAD_SUN_PRACTICE"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "For full sun-protection guidance see common/sun_protection.json.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ],
+    "patient_education": [
+      {
+        "text": "The AAD notes BCC is often a slow-growing bump, sore-like growth or rough-feeling area, so it can be easy to dismiss as harmless.",
+        "source_ids": [
+          "AAD_BCC_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Some BCCs are aggressive: the AAD notes that an MRI or CT scan is sometimes used to see how deep a BCC has grown, for example into muscle, cartilage or bone, or around a nerve. Whether this is needed is decided by a clinician.",
+        "source_ids": [
+          "AAD_BCC_CAUSES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes that recurrence of BCC after initial treatment is not uncommon.",
+        "source_ids": [
+          "DN_BCC_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "lookalikes_and_limits": [
+      {
+        "text": "The AAD notes that other skin conditions, such as psoriasis and different types of rashes, can also cause rough, scaly patches, so a biopsy is sometimes used to tell them apart from BCC.",
+        "source_ids": [
+          "AAD_BCC_MAIN"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes several lesions can be mistaken for BCC, and that other skin cancers (squamous cell carcinoma, melanoma) have a similar peak age and may be present at the same time.",
+        "source_ids": [
+          "DN_BCC_SOC"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet lists pigmented BCC among conditions that can mimic melanoma.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD states you cannot know whether you have this skin cancer by looking at pictures.",
+        "source_ids": [
+          "AAD_BCC_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "type": "gap",
+      "text": "The AAD 'causes' wording about BCC and UV exposure came from a staging/sandbox page and was not used; DermNet and AAD tanning statements were used instead.",
+      "action": "Confirm AAD wording on causes from the live AAD BCC page."
+    },
+    {
+      "type": "url_caveat",
+      "text": "Three AAD BCC pages were seen only as excerpts and exact titles were not captured; one URL path says 'causes' but returned the consolidated BCC page.",
+      "action": "Open each URL to confirm content and title."
+    }
+  ],
+  "review_items": [
+    "Squamous cell carcinoma is also a class in PAD-UFES-20; BCC and SCC can have overlapping clinical presentations and require dermatological biopsy for definitive confirmation."
+  ]
+}

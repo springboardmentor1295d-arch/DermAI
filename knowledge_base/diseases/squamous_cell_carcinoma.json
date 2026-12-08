@@ -1,0 +1,221 @@
+{
+  "schema_version": "1.0.0",
+  "disease_id": "squamous_cell_carcinoma",
+  "display_name": "Squamous Cell Carcinoma (SCC)",
+  "dataset": {
+    "name": "PAD-UFES-20",
+    "label_code": "SCC",
+    "in_dataset": true,
+    "label_summary": "Squamous cell carcinoma; biopsy-proven in PAD-UFES-20. In PAD-UFES-20, Bowen's disease (SCC in situ) is also grouped with SCC.",
+    "broad_category": false,
+    "refs": [
+      "PAD_MENDELEY",
+      "PAD_ISIC"
+    ]
+  },
+  "clinical_category": "Keratinocyte Carcinoma (Malignant)",
+  "triage_priority": "High Priority",
+  "synonyms": [
+    {
+      "term": "cutaneous squamous cell carcinoma",
+      "source_ids": [
+        "DN_AK_PRO"
+      ]
+    },
+    {
+      "term": "cSCC",
+      "source_ids": [
+        "DN_AK_PRO"
+      ]
+    }
+  ],
+  "nature": "Skin cancer (malignant tumour of keratinocytes / non-melanoma skin cancer).",
+  "nature_refs": [
+    "DN_AK_PRO",
+    "AAD_AK_SPOT"
+  ],
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "Squamous cell carcinoma (SCC) is a type of skin cancer that develops in keratinocytes; it can develop from untreated actinic keratoses.",
+        "source_ids": [
+          "AAD_AK_SPOT",
+          "DN_AK_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet describes cutaneous squamous cell carcinoma as a malignant keratinocyte skin cancer; actinic keratosis may be considered an early or precursor form.",
+        "source_ids": [
+          "DN_AK_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Examination of removed tissue under a microscope (histopathology biopsy) is required for definitive diagnostic confirmation of cutaneous squamous cell carcinoma.",
+        "source_ids": [
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "appearance": [
+      {
+        "text": "DermNet describes a tender, thickened, ulcerated or rapidly enlarging spot as suspicious for squamous cell carcinoma.",
+        "source_ids": [
+          "DN_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Lesions often present as rough, crusted, or scaly red spots, plaques, or firm nodules that may bleed easily with minor trauma.",
+        "source_ids": [
+          "AAD_AK_SPOT",
+          "DN_AK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "risk_factors": [
+      {
+        "text": "Cumulative ultraviolet (UV) radiation exposure and long-term sun damage are recognized primary risk factors for squamous cell carcinoma.",
+        "source_ids": [
+          "BSF_AK",
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Poor immune function (from ageing, predisposing disease or immunosuppressive medications) makes squamous cell skin lesions more likely.",
+        "source_ids": [
+          "DN_AK_PRO",
+          "BSF_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "A personal history of multiple actinic keratoses or previous keratinocyte skin cancer is associated with increased risk.",
+        "source_ids": [
+          "DN_AK",
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "warning_signs": [
+      {
+        "text": "A skin patch or growth that begins to bleed, gets bigger, changes colour, feels tender, or develops into a firm lump should be checked for skin cancer.",
+        "source_ids": [
+          "NHSW_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The NHS lists a growth or area of skin that hurts, itches, bleeds, crusts or scabs for more than 4 weeks as a reason to see a GP.",
+        "source_ids": [
+          "NHS_NONMEL_WIDGET"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "when_to_seek_evaluation": [
+      {
+        "text": "Prompt evaluation by a board-certified dermatologist is recommended for any scaly spot that is tender, growing rapidly, bleeding, or thickening.",
+        "source_ids": [
+          "AAD_AK_SPOT",
+          "DN_AK"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The NHS advises seeing a GP about new patches and about growths that bleed, enlarge, change colour, or feel tender.",
+        "source_ids": [
+          "NHSW_AK",
+          "NHS_NONMEL_WIDGET"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ],
+    "general_precautions": [
+      {
+        "text": "Avoid picking, scratching, rubbing, or attempting home removal or topical acid treatment on suspected skin cancer lesions.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      },
+      {
+        "text": "Perform regular full-body skin self-checks to detect changing spots early and bring any concerns to a medical doctor.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ],
+    "sun_protection": [
+      {
+        "text": "Protecting skin from ultraviolet exposure with clothing, wide-brimmed hats, and sunscreen lowers the risk of developing squamous cell skin lesions.",
+        "source_ids": [
+          "NIDIRECT_AK",
+          "AAD_SUN_PRACTICE"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "For full sun-protection guidance see common/sun_protection.json.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ],
+    "patient_education": [
+      {
+        "text": "Decisions about medical management, surgical excision, or topical therapies are determined by qualified clinicians based on lesion staging and patient health; this knowledge base does not provide treatment advice.",
+        "source_ids": [
+          "DN_AK_OLD"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "An image-analysis result indicating squamous cell carcinoma is an educational screening aid and cannot replace a clinical histopathology biopsy.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ],
+    "lookalikes_and_limits": [
+      {
+        "text": "DermNet notes several lesions can be mistaken for BCC, and that other skin cancers (squamous cell carcinoma, melanoma) have a similar peak age and can have overlapping visual features.",
+        "source_ids": [
+          "DN_BCC_SOC"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Seborrheic keratoses, hypertrophic actinic keratoses, and warts can visually resemble squamous cell carcinoma.",
+        "source_ids": [
+          "DN_SK_LEGACY",
+          "AAD_SK_A_TO_Z",
+          "DN_AK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Because squamous cell carcinoma has variable clinical presentations, no mobile image analysis can confirm or rule out invasive disease.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "type": "gap",
+      "text": "Squamous cell carcinoma was not authored as an independent primary class in the legacy kb_diseases.py file. Sourced claims here are derived from cross-references in the project's AK, BCC, and dataset notes.",
+      "action": "Qualified dermatologist to review and provide comprehensive dedicated clinical guidelines for SCC."
+    }
+  ],
+  "review_items": [
+    "Dermatologist review required to approve dedicated patient-education statements for SCC.",
+    "Confirm clinical distinction guidance between hypertrophic AK, keratoacanthoma, and early invasive SCC for lay users."
+  ]
+}

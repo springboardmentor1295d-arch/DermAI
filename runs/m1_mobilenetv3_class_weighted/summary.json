@@ -1,0 +1,36 @@
+{
+  "run_name": "m1_mobilenetv3_class_weighted",
+  "model_name": "mobilenet_v3_large",
+  "monitor": "val_macro_f1",
+  "best_epoch": 6,
+  "best_score": 0.5798337882406436,
+  "best_metrics": {
+    "loss": 0.9717645734620729,
+    "acc": 0.6271186440677966,
+    "macro_f1": 0.5798337882406436,
+    "balanced_acc": 0.59199869183407
+  },
+  "last_epoch": 10,
+  "last_metrics": {
+    "loss": 1.0636427044579826,
+    "acc": 0.5980629539951574,
+    "macro_f1": 0.5793300581479602,
+    "balanced_acc": 0.5820478055763039
+  },
+  "epochs_run": 10,
+  "stage_epochs": {
+    "head": 10
+  },
+  "stop_reasons": {
+    "head": "early stopping after 4 epochs without improvement"
+  },
+  "total_seconds": 457.3918969631195,
+  "seconds_per_epoch": 45.73918969631195,
+  "device": "cpu",
+  "torch_version": "2.14.1+cpu",
+  "python_version": "3.13.5",
+  "platform": "Windows-11-10.0.22621-SP0",
+  "params_total": 4209718,
+  "params_trainable_stage1": 1237766,
+  "checkpoint_mb": 17.0
+}

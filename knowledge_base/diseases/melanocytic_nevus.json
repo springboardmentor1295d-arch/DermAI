@@ -1,0 +1,321 @@
+{
+  "schema_version": "1.0.0",
+  "disease_id": "melanocytic_nevus",
+  "display_name": "Melanocytic Nevus (mole)",
+  "dataset": {
+    "name": "PAD-UFES-20",
+    "label_code": "NEV",
+    "in_dataset": true,
+    "label_summary": "Nevus. In PAD-UFES-20, NEV may carry a clinical rather than biopsy diagnosis.",
+    "broad_category": false,
+    "refs": [
+      "PAD_MENDELEY",
+      "PAD_ISIC"
+    ]
+  },
+  "clinical_category": "Benign Melanocytic Lesion",
+  "triage_priority": "Low Priority",
+  "synonyms": [
+    {
+      "term": "mole",
+      "source_ids": [
+        "DN_MOLE"
+      ]
+    },
+    {
+      "term": "melanocytic naevus (UK spelling)",
+      "source_ids": [
+        "DN_MOLE"
+      ]
+    },
+    {
+      "term": "naevocytic naevus",
+      "source_ids": [
+        "DN_MOLE"
+      ]
+    }
+  ],
+  "nature": "Common benign (non-cancerous) lesion caused by a local build-up of pigment cells.",
+  "nature_refs": [
+    "DN_MOLE"
+  ],
+  "content_version": "2026-11-22",
+  "review_status": "draft_requires_dermatologist_review",
+  "last_modified": "2026-11-22",
+  "safety_disclaimer": "This information is provided strictly for educational and informational purposes. It does not constitute a medical diagnosis, clinical prognosis, or treatment recommendation. An AI prediction does not confirm or rule out skin disease, nor does confidence indicate disease probability. Never delay seeking professional evaluation based on AI results. Consult a board-certified dermatologist for professional clinical assessment.",
+  "sections": {
+    "overview": [
+      {
+        "text": "A melanocytic naevus (mole) is a common benign skin lesion caused by a local build-up of pigment cells (melanocytes).",
+        "source_ids": [
+          "DN_MOLE"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Almost everyone has at least one mole. DermNet notes that most white-skinned New Zealanders have 20-50.",
+        "source_ids": [
+          "DN_NAEVUS_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Moles can be present at birth (congenital; about 1% of people) or appear later (acquired).",
+        "source_ids": [
+          "DN_NAEVUS_PRO",
+          "DN_MOLE"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "NCI notes that common moles usually appear in childhood, most people keep developing new moles until about age 40, and in older people common moles tend to fade away.",
+        "source_ids": [
+          "NCI_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet notes that acquired moles often follow sun exposure and may fade away later.",
+        "source_ids": [
+          "DN_NAEVUS_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "appearance": [
+      {
+        "text": "DermNet describes a common mole as a flat mole of a single uniform colour; in dark skin, moles are often black.",
+        "source_ids": [
+          "DN_NAEVUS_TOPIC"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Most harmless moles are round or oval with a smooth edge; they can be flat or raised, smooth or rough, and sometimes have hair growing from them.",
+        "source_ids": [
+          "NIDIRECT_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Moles range from a couple of millimetres to several centimetres across.",
+        "source_ids": [
+          "DN_NAEVUS_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The NHS notes that normal moles are usually small, often about the size of the end of a pencil or smaller.",
+        "source_ids": [
+          "NHS_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Moles vary widely in appearance. DermNet describes subtypes such as halo naevus (a mole with a white halo that may fade over several years), Spitz naevus (a pink or brown dome-shaped mole in children and young adults) and atypical naevi (unusual-looking, large or different from the person's other moles).",
+        "source_ids": [
+          "DN_NAEVUS_PRO",
+          "DN_MOLE"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "risk_factors": [
+      {
+        "text": "Having many moles tends to run in families.",
+        "source_ids": [
+          "DN_NAEVUS_PRO",
+          "NIDIRECT_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Acquired moles are associated with sun exposure.",
+        "source_ids": [
+          "DN_NAEVUS_PRO"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Having many small moles or several large ones is associated with a higher risk of melanoma.",
+        "source_ids": [
+          "NCI_MOLES",
+          "ACS_MEL_RISK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Atypical (dysplastic) moles look somewhat like normal moles but have some features of melanoma, are often larger, and have an abnormal shape or colour; people with multiple atypical moles are at increased melanoma risk.",
+        "source_ids": [
+          "ACS_MEL_RISK",
+          "DN_MOLE"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The American Cancer Society cites an estimated lifetime melanoma risk of 0-5% in congenital melanocytic naevi, depending on the size of the naevus, and notes the chance of any single mole turning into cancer is very low.",
+        "source_ids": [
+          "ACS_MEL_RISK"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "warning_signs": [
+      {
+        "text": "The NHS lists a mole that has changed size, shape or colour, is painful or itchy, or is inflamed, bleeding or crusty.",
+        "source_ids": [
+          "NHS_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "NI Direct (adapted from NHS content) notes that most moles have only one or two colours, whereas many (but not all) melanomas have several shades, and advises noting new moles, particularly after the teenage years when new moles become less common, and changes to existing moles.",
+        "source_ids": [
+          "NIDIRECT_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "NCI notes that the first sign of melanoma is often a change in the shape, colour, size or feel of an existing mole, or a new coloured or unusual spot.",
+        "source_ids": [
+          "NCI_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "The AAD lists a spot that looks different from the rest of the spots on the skin as a warning sign.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "when_to_seek_evaluation": [
+      {
+        "text": "The NHS advises seeing a GP if a mole has changed size, shape or colour, is painful or itchy, or is inflamed, bleeding or crusty.",
+        "source_ids": [
+          "NHS_MOLES"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "NI Direct (adapted from NHS content) advises seeing a GP about any change in a mole or any worry about one, because changes may be an early sign of melanoma.",
+        "source_ids": [
+          "NIDIRECT_MOLES"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "NCI notes that people do not normally need a common mole removed because very few turn into melanoma; doctors usually remove moles that have changed, or new coloured or otherwise suspicious areas.",
+        "source_ids": [
+          "NCI_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet lists many moles and multiple atypical moles among melanoma risk factors; clinicians may use photographic monitoring for people at higher risk.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "general_precautions": [
+      {
+        "text": "NI Direct (adapted from NHS content) advises checking your skin every few months for new moles and changes to existing ones, noting that a mole can change over weeks or months.",
+        "source_ids": [
+          "NIDIRECT_MOLES"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "The AAD offers a body mole map for recording moles so that change can be spotted early.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_guidance"
+      }
+    ],
+    "sun_protection": [
+      {
+        "text": "DermNet states that sun protection is important at any age to reduce skin ageing and skin cancer risk.",
+        "source_ids": [
+          "DN_NAEVUS_TOPIC"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "NI Direct (adapted from NHS content) advises extra care in the sun if you have a lot of moles.",
+        "source_ids": [
+          "NIDIRECT_MOLES"
+        ],
+        "claim_type": "sourced_guidance"
+      },
+      {
+        "text": "For full sun-protection guidance see common/sun_protection.json.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ],
+    "patient_education": [
+      {
+        "text": "Most moles are not cancerous. The American Cancer Society states the chance of any single mole turning into cancer is very low, but anyone with lots of irregular or large moles has an increased risk of melanoma.",
+        "source_ids": [
+          "ACS_MEL_RISK"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Moles can change in number and appearance over time; some fade away and some respond to hormonal changes such as pregnancy.",
+        "source_ids": [
+          "NIDIRECT_MOLES",
+          "NCI_MOLES"
+        ],
+        "claim_type": "sourced_fact"
+      }
+    ],
+    "lookalikes_and_limits": [
+      {
+        "text": "Early melanoma can be mistaken for a mole: the AAD shows melanomas that look like odd-shaped moles.",
+        "source_ids": [
+          "AAD_MEL_SYMPTOMS"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "Most melanomas do not arise from an existing mole: DermNet reports about 75% arise from normal-looking skin, and a 2017 meta-analysis found only 29% were nevus-associated.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "DermNet's differential diagnosis for melanoma includes benign melanocytic naevi, so a mole-like appearance does not rule out melanoma.",
+        "source_ids": [
+          "DN_MELANOMA"
+        ],
+        "claim_type": "sourced_fact"
+      },
+      {
+        "text": "A 'melanocytic nevus' output from an image-analysis model cannot distinguish a harmless mole from an atypical mole or a melanoma, and must not be presented as reassurance.",
+        "source_ids": [],
+        "claim_type": "app_policy"
+      }
+    ]
+  },
+  "gaps": [
+    {
+      "type": "gap",
+      "text": "The NHS Moles page itself was only seen as a short excerpt (see-a-GP list). Additional detail on normal moles (e.g. how common, pregnancy changes) was taken from NI Direct, which states its content is adapted from the NHS website.",
+      "action": "Open https://www.nhs.uk/conditions/moles/ and confirm wording."
+    },
+    {
+      "type": "gap",
+      "text": "No retrieved source gave a specific schedule for self-checks; NI Direct says 'every few months'. The AAD says 'as often as your dermatologist recommends'.",
+      "action": "Dermatologist to decide the wording."
+    }
+  ],
+  "review_items": [
+    "Confirm how to describe 'atypical' versus 'dysplastic' moles to lay users (terminology is contested in DermNet's pathology pages)."
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "run_name": "m2_efficientnet_b0",
+  "model_name": "efficientnet_b0",
+  "seed": 42,
+  "image_size": 224,
+  "batch_size": 32,
+  "optimizer": "adamw",
+  "lr": 0.001,
+  "weight_decay": 0.0001,
+  "max_epochs": 10,
+  "use_class_weights": true,
+  "monitor": "val_macro_f1",
+  "early_stop_patience": 4,
+  "early_stop_min_delta": 0.0,
+  "scheduler": "plateau",
+  "scheduler_factor": 0.5,
+  "scheduler_patience": 1,
+  "min_lr": 1e-06,
+  "fine_tune_blocks": 0,
+  "fine_tune_lr": 0.0001,
+  "fine_tune_max_epochs": 5
+}
